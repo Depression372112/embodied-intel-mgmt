@@ -193,7 +193,7 @@ function daysUntil(ds){if(!ds)return null;try{return Math.ceil((new Date(ds+'T00
 function fmtNum(n){if(n==null||n==='')return '—';var x=Number(n);return isNaN(x)?esc(n):x.toLocaleString('zh-CN');}
 var CHIP_MAP={'线索':'gray','立项评审':'amber','选型中':'amber','已部署':'green','运营中':'green','复盘归档':'blue','搁置':'red','在库':'gray','维修中':'red','退役':'gray','待执行':'gray','执行中':'amber','已完成':'green','异常':'red','待处理':'red','处理中':'amber','已闭环':'green','待验收':'amber','已验收':'green','整改中':'amber','在售':'green','预订':'blue','研发中':'gray','已停产':'gray','高':'red','中':'amber','低':'gray'};
 function chip(s){if(!s)return '<span class="dim">—</span>';return '<span class="chip c-'+(CHIP_MAP[s]||'gray')+'">'+esc(s)+'</span>';}
-function chipCat(s){var m={'新品':'blue','订单':'green','融资':'amber','政策':'blue','招投标':'green','风险':'red','案例':'gray','数据':'gray'};return '<span class="chip c-'+(m[s]||'gray')+'">'+esc(s)+'</span>';}
+function chipCat(s){var m={'新品':'blue','订单':'green','融资':'amber','政策':'blue','招投标':'green','风险':'red','案例':'gray','数据':'gray','论文':'blue','开源':'green','媒体':'amber'};return '<span class="chip c-'+(m[s]||'gray')+'">'+esc(s)+'</span>';}
 
 /* ================= 状态与存储 ================= */
 var db=null,view='dashboard',intelTab='competitors',q={},pendingConfirm=null,formCtx=null,lastSummary='';
@@ -590,6 +590,7 @@ function renderIntel(){
   else{rows.sort(function(a,b){return String(b.date||'').localeCompare(String(a.date||''));});}
   var h='<div class="tabs"><button class="tab'+(isC?' on':'')+'" data-action="tab" data-tab="competitors">竞品库（'+db.competitors.length+'）</button><button class="tab'+(!isC?' on':'')+'" data-action="tab" data-tab="events">行业动态（'+db.events.length+'）</button></div>';
   h+='<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap"><input class="search" placeholder="搜索'+(isC?'竞品':'动态')+'…" value="'+esc(q[key]||'')+'" oninput="onSearch(this.value)"><span class="dim" style="font-size:12px">'+(isC?'价格、参数与定位对比，可从调研数据持续维护':'新品 / 订单 / 融资 / 政策 / 招投标 / 风险 / 案例')+'</span></div>';
+  if(!isC){h+='<div class="dim" style="font-size:12px;margin:-2px 0 10px;display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span>每日自动情报：arXiv 论文 / GitHub 开源 / 行业媒体 · 每天 08:00（北京时间）自动更新</span><span>'+(db.settings.intelSyncedAt?('已同步 '+esc(String(db.settings.intelSyncedAt).replace('T',' ').slice(0,16))+' UTC'):'尚未同步')+'</span><button class="btn" data-action="sync-intel" style="padding:3px 12px;font-size:12px">↻ 立即同步</button></div>';}
   h+=(rows.length?tableHTML(isC?COLS_COMPETITOR:COLS_EVENT,rows,rowActs):emptyHTML(isC?'竞品库为空。点击右上角「＋ 竞品」录入第一条。':'暂无动态。点击右上角「＋ 动态」记录行业事件。'));
   h+='</div>';
   $('#view').innerHTML=h;
@@ -689,10 +690,44 @@ CUSTOM_ACTIONS['do-wipe']=function(){confirmBox('将清空全部数据（不可�
 CUSTOM_ACTIONS['do-save-org']=function(){db.settings.orgName=$('#org-input').value.trim();save();toast('已保存');};
 CUSTOM_ACTIONS['summary']=actSummary;
 CUSTOM_ACTIONS['do-copy']=actCopy;
+/* ================= 每日情报自动同步 ================= */
+var intelSyncing=false;
+function syncDailyIntel(manual){
+  if(intelSyncing)return;
+  intelSyncing=true;
+  if(manual)toast('正在同步每日情报…');
+  fetch('data/intel.json?ts='+Date.now()).then(function(r){
+    if(!r.ok)throw new Error('http '+r.status);
+    return r.json();
+  }).then(function(d){
+    var items=(d&&d.items)||[];
+    var exist={};
+    db.events.forEach(function(e){exist[e.title]=1;if(e.url)exist[e.url]=1;});
+    var added=0;
+    items.forEach(function(it){
+      if(!it.title)return;
+      if(exist[it.title]||(it.url&&exist[it.url]))return;
+      db.events.unshift({id:uid(),date:it.date||'',category:it.category||'媒体',company:it.company||it.source||'',title:it.title,detail:(it.detail||'')+(it.url?('\n原文：'+it.url):''),source:it.source||'每日情报',url:it.url||'',created:new Date().toISOString()});
+      exist[it.title]=1;if(it.url)exist[it.url]=1;
+      added++;
+    });
+    db.settings.intelSyncedAt=d.updated_at||new Date().toISOString();
+    save();
+    intelSyncing=false;
+    if(view==='intel'||view==='dashboard')renderView();
+    if(manual)toast(added?('同步完成，新增 '+added+' 条情报'):'已是最新，无新增情报');
+    else if(added>0)toast('每日情报已更新：新增 '+added+' 条');
+  }).catch(function(e){
+    intelSyncing=false;
+    if(manual)toast('同步失败：每日同步在在线版可用，或请检查网络后重试');
+  });
+}
+CUSTOM_ACTIONS['sync-intel']=function(){syncDailyIntel(true);};
 /* ================= 启动 ================= */
 load();
 renderNav();
 go('dashboard');
+syncDailyIntel(false);
 </script>
 </body>
 </html>
