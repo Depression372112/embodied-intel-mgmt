@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T04:00:34Z",
+ "updated_at": "2026-12-25T04:06:43Z",
  "items": [
   {
    "date": "2026-12-25",
@@ -58,6 +58,15 @@
   {
    "date": "2026-12-25",
    "category": "开源",
+   "company": "Xavier-N3",
+   "title": "Xavier-N3/od165-humanoid：1.65 m humanoid robot generated in Python with FreeCAD, with FEA and interferen…",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-25",
+   "source": "GitHub",
+   "url": "https://github.com/Xavier-N3/od165-humanoid"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "开源",
    "company": "AkbarL090",
    "title": "AkbarL090/robo-soccer-arena：3D humanoid robot soccer game for the browser. 3v3 and 5v5, AI teams, online ro…",
    "detail": "★ 0 ｜ 语言：JavaScript ｜ 最近更新：2026-12-25",
@@ -93,12 +102,12 @@
   },
   {
    "date": "2026-12-25",
-   "category": "开源",
-   "company": "zzy507-genius",
-   "title": "zzy507-genius/kuavo-embodied-robotics：基于乐聚鲁班2号的人形机器人具身智能项目，探索RGB-D视觉感知、多传感器融合、自主导航与避障、自然语言任务理解、机械臂自主抓取及人机交互递送。An embo…",
-   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-25",
-   "source": "GitHub",
-   "url": "https://github.com/zzy507-genius/kuavo-embodied-robotics"
+   "category": "媒体",
+   "company": "量子位",
+   "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+   "detail": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/519396.html"
   },
   {
    "date": "2026-12-24",
@@ -117,6 +126,33 @@
    "detail": "将大语言模型领域的强化学习方法，用到机器人操作上。",
    "source": "量子位",
    "url": "https://www.qbitai.com/2026/12/519232.html"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "曹操出行取得天津市立法后首张智能网联汽车道路测试牌照，L4 级 Robotaxi 将在滨海新区开测",
+   "detail": "<p data-vmark=\"7d09\">IT之家 12 月 25 日消息，曹操出行今天（25 日）上午宣布，曹操出行率先取得天津市智能网联汽车道路测试牌照，成为《天津市促进智能网联汽车发展条例》发布后的首个获批企业，计划在天津滨海新区启动 L4 级 Robotaxi 道路测试。</p><p data-vmark=\"742b\">目前，曹操出行第二代 Robotaxi 车队规模已超过 250 辆，…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/047/326.htm"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "超 200 万散户已入局：券商狂推 AI 炒股，专家泼冷水称高频不等于高收益",
+   "detail": "<p data-vmark=\"a240\">IT之家 12 月 25 日消息，彭博社昨日（12 月 24 日）发布博文，报道称券商纷纷推出 AI 交易机器人，散户交易热度随之升温。这些工具拉高了散户的交易频率，<strong>券商因此获益，但专家泼冷水称高频不等于高收益。</strong></p><p style=\"text-align: center;\" data-vmark=\"0d4b\"><i…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/047/285.htm"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "开源",
+   "company": "zzy507-genius",
+   "title": "zzy507-genius/kuavo-embodied-robotics：基于乐聚鲁班2号的人形机器人具身智能项目，探索RGB-D视觉感知、多传感器融合、自主导航与避障、自然语言任务理解、机械臂自主抓取及人机交互递送。An embo…",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-25",
+   "source": "GitHub",
+   "url": "https://github.com/zzy507-genius/kuavo-embodied-robotics"
   }
  ]
 }
