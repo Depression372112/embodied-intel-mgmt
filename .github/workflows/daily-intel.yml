@@ -13,6 +13,10 @@ on:
 permissions:
   contents: write      # 允许把 data/intel.json 提交回仓库
 
+concurrency:
+  group: daily-intel   # 同一时间只允许一个情报更新任务，避免并发推送冲突
+  cancel-in-progress: false
+
 jobs:
   update-intel:
     runs-on: ubuntu-latest
@@ -39,5 +43,6 @@ jobs:
             echo "数据无变化，跳过提交"
           else
             git commit -m "chore(intel): 每日情报更新 $(date -u +%F)"
+            git pull --rebase origin main
             git push
           fi

@@ -102,6 +102,41 @@ def fetch_arxiv():
     return items
 
 
+def fetch_semantic_scholar():
+    """Semantic Scholar Graph API（免费匿名）：arXiv 被限流时的论文备用源
+    bulk 接口支持按出版日期倒序，取最新论文"""
+    items = []
+    for q in ['"embodied intelligence"', '"humanoid robot"']:
+        url = (
+            "https://api.semanticscholar.org/graph/v1/paper/search/bulk?query="
+            + urllib.parse.quote(q)
+            + "&fields=title,abstract,authors,publicationDate,url,externalIds"
+            + "&sort=publicationDate:desc"
+        )
+        try:
+            data = json.loads(http_get(url, timeout=25).decode("utf-8"))
+            for p in (data.get("data") or [])[:8]:
+                title = clean(p.get("title"), 150)
+                if not title:
+                    continue
+                authors = [a.get("name", "") for a in (p.get("authors") or [])]
+                ext = p.get("externalIds") or {}
+                link = ("https://arxiv.org/abs/" + ext["ArXiv"]) if ext.get("ArXiv") else (p.get("url") or "")
+                items.append({
+                    "date": p.get("publicationDate") or "",
+                    "category": "论文",
+                    "company": "Semantic Scholar",
+                    "title": title,
+                    "detail": ("作者：" + "、".join(authors[:3]) + (" 等" if len(authors) > 3 else "") + "｜" if authors else "") + clean(p.get("abstract") or ""),
+                    "source": "Semantic Scholar",
+                    "url": link,
+                })
+        except Exception as e:
+            stats["errors"].append("s2 %s: %s" % (q, e))
+        time.sleep(2)
+    return items
+
+
 def fetch_github():
     """GitHub Search API：相关开源仓库（按最近更新排序）"""
     headers = {"Accept": "application/vnd.github+json"}
@@ -195,7 +230,11 @@ def fetch_rss():
 
 def main():
     print("开始抓取每日情报…")
-    fresh = fetch_arxiv() + fetch_github() + fetch_rss()
+    papers = fetch_arxiv()
+    if not papers:  # arXiv 对云 IP 限流（429）时，降级到 Semantic Scholar
+        print("arXiv 不可用，切换到 Semantic Scholar 备用论文源…")
+        papers = fetch_semantic_scholar()
+    fresh = papers + fetch_github() + fetch_rss()
     print("本次抓取：论文 %d 条，开源 %d 条，媒体 %d 条" % (
         sum(1 for i in fresh if i["category"] == "论文"),
         sum(1 for i in fresh if i["category"] == "开源"),

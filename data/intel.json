@@ -1,6 +1,150 @@
 {
- "updated_at": "2026-12-25T04:06:43Z",
+ "updated_at": "2026-12-25T04:11:47Z",
  "items": [
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "WorldPACE: Physically Aligned Post-Training for Reliable World Modeling",
+   "detail": "作者：Yuquan Xue、Chuanrui Zhang、Zhiliang Zhu 等｜World models are rapidly emerging as a foundation for embodied intelligence, enabling candidate robot behaviors to be simulated and evaluated. However, perceptually realistic prediction do not guaran…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.40834v1"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+   "detail": "作者：Wanshui Gan、Jinghao Yan、Kaixu Chen 等｜We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs …",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.39846v1"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "BBM: Brain-Body Models for Real-Time Embodied Intelligence",
+   "detail": "作者：Haoran Lv、Yongchang Yu、Manqin Wang 等｜Autoregressive language models condition on a fixed input per turn and define no distribution over whether to act at a given moment. End-to-end embodied models couple cognition and motor control: act…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.36600v1"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge",
+   "detail": "作者： Huawei Noah EAI Team｜What forms can scaling take in embodied intelligence? Modern discussions of scaling have largely centered on increasing training data, neural network size, and computation. Yet an earlier tradition i…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.35965v1"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+   "detail": "作者：Yuyang Liu、Xueguang Lyu、Yang Gao｜A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.35352v1"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment",
+   "detail": "作者：Yongzheng Lai、Tao Wang、Kaiyuan Liu 等｜We present Unisis, an open-source platform for coding agents and robotics researchers working across simulation, rendering, scene synthesis, learning, validation, and deployment. A robotics pipeline …",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.34431v1"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence",
+   "detail": "作者：Haoxiang Ren、Yifei Sheng、Haonan Wang 等｜Developing general-purpose robots calls for scalable learning systems that can translate diverse experience and additional computation into continual improvements in capability. Offline world model-b…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.34257v1"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+   "detail": "作者：Heqing Yang、Yang Yi、Zitong Bai 等｜Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or …",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.34004v1"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+   "detail": "作者：Jiho Choi、Vijay Kumar BG、Sparsh Garg 等｜Evaluating driving vision-language-action (VLA) policies across diverse traffic conditions requires costly closed-loop simulation. We study budgeted agentic verification, where an agent adaptively se…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.41273v1"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs",
+   "detail": "作者：Yifan Chang、Jiangnan Shao、Xiaofeng Wang 等｜Vision-language-action (VLA) models have recently achieved remarkable progress through large-scale pretraining followed by supervised fine-tuning and reinforcement learning, particularly with the eme…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.41128v1"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+   "detail": "作者：Hankyeol Kim、Jinwoo Park、Woojun Lee 等｜In Weight Space Programming, a large language model writes a program that computes a weight update. To assess the potential of this approach for efficient and stable robot learning, we test how well …",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.41035v1"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models",
+   "detail": "作者：Yifei Zhang、Zezheng Huai、Jinhao Wu 等｜We introduce $η_0$ (ETA0), a 27B agentic model for robot use. In the ETA System, $η_0$ controls simulated and physical robots through a shared interface called OpenETA. Given a goal, the model decide…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.40976v1"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+   "detail": "作者：Wenzhi He、Yang Li｜Vision-language-action (VLA) models and visuomotor policies have advanced robot manipulation, yet their generalization to unseen environments remains limited by the lack of environment diversity in t…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.40948v1"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+   "detail": "作者：Zikang Zhou、Chantong Wang、Hongxin Chen 等｜While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action …",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.40796v1"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation",
+   "detail": "作者：Yiqi Deng、Jiafeng Xu、Haoming Xu 等｜Robotic manipulation is inherently partially observable: similar observations may require different actions depending on interaction history. Many existing vision-language-action (VLA) and world-acti…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.40741v1"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation",
+   "detail": "作者：Chengcheng Wang、Yuheng Shi、Jinjing Zhao 等｜Generalist bimanual manipulation faces a sharp trade-off between deliberative vision-language planners, which verify long-horizon plans and millimeter tolerances at high prefill cost, and reactive ac…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.40608v1"
+  },
   {
    "date": "2026-12-25",
    "category": "开源",
@@ -99,15 +243,6 @@
    "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-25",
    "source": "GitHub",
    "url": "https://github.com/benjiesiegel1414/robotetfs"
-  },
-  {
-   "date": "2026-12-25",
-   "category": "媒体",
-   "company": "量子位",
-   "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-   "detail": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/519396.html"
   },
   {
    "date": "2026-12-24",
