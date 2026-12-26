@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T04:13:18Z",
+ "updated_at": "2026-12-26T00:44:30Z",
  "items": [
   {
    "date": "2026-12-24",
@@ -77,6 +77,87 @@
    "date": "2026-12-24",
    "category": "论文",
    "company": "arXiv",
+   "title": "Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use",
+   "detail": "作者：Michael Danner、Jan Weber、Bakir Hadžić 等｜Service robots are increasingly deployed in human-shared environments to provide orientation, information, and guidance. Their successful integration depends not only on technical performance, but al…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.40767v1"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+   "detail": "作者：Yingji Zhong、Xiaoji Zheng、Xiaoyang Guo 等｜Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.40603v1"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Design and Analysis of Nano Medical Foundation Models",
+   "detail": "作者：Yen-Che Hsiao、Abhishek Dutta｜This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow int…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.39824v1"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
+   "detail": "作者：Jinyi Sun、Zuxing Lu、Yangsong Zhang 等｜Natural language offers an intuitive interface for controlling humanoid robots, yet real-world interaction demands more than executing isolated prompts: a robot must incorporate newly arriving instru…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.39819v1"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives",
+   "detail": "作者：Irfan Tito Kurniawan、Guanda Li、Wei Zhu 等｜Diverse locomotion styles help humanoid robots communicate intent and gain social acceptance. With deep reinforcement learning (DRL), making each style controllable and terrain-adaptive typically req…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.39146v1"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "AnticipSteer: Closed-Loop Anticipatory Steering of Motion Diffusion in Real Crowds",
+   "detail": "作者：Lu Dong、Deep Patel、Iain Melvin 等｜Generating goal-directed whole-body human motion among moving people is key to populating virtual environments and to synthesizing training data for humanoid robots, yet remains challenging: pretrain…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.38400v1"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Beyond Incremental Trajectory: Diffusion Policy for Visual Navigation Centered on Absolute Trajectory Representations",
+   "detail": "作者：Yuan Ding、Bingxu Zhu、Nan Luo 等｜Visual navigation seeks continuous closed-loop generation of safe, coherent, executable trajectories from onboard visual observations. Diffusion-based navigation policies commonly generate sequences …",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.36216v1"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "detail": "作者：Runpei Dong、Xialin He、Saurabh Gupta 等｜We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.35514v1"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+   "detail": "作者：Ying Wu、Boxuan Dong、Heshuai Li 等｜Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlle…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.41454v1"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
    "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
    "detail": "作者：Jiho Choi、Vijay Kumar BG、Sparsh Garg 等｜Evaluating driving vision-language-action (VLA) policies across diverse traffic conditions requires costly closed-loop simulation. We study budgeted agentic verification, where an agent adaptively se…",
    "source": "arXiv",
@@ -137,31 +218,31 @@
    "url": "http://arxiv.org/abs/2612.40741v1"
   },
   {
-   "date": "2026-12-24",
-   "category": "论文",
-   "company": "arXiv",
-   "title": "Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation",
-   "detail": "作者：Chengcheng Wang、Yuheng Shi、Jinjing Zhao 等｜Generalist bimanual manipulation faces a sharp trade-off between deliberative vision-language planners, which verify long-horizon plans and millimeter tolerances at high prefill cost, and reactive ac…",
-   "source": "arXiv",
-   "url": "http://arxiv.org/abs/2612.40608v1"
+   "date": "2026-12-25",
+   "category": "开源",
+   "company": "avaperez34",
+   "title": "avaperez34/embodied-ae：Embodied.ae — Independent UAE Embodied AI & Humanoid Robotics Intelligence Hub …",
+   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-25",
+   "source": "GitHub",
+   "url": "https://github.com/avaperez34/embodied-ae"
   },
   {
    "date": "2026-12-25",
    "category": "开源",
-   "company": "weltin12138-create",
-   "title": "weltin12138-create/industry-research-portfolio：Independent cross-industry research: semiconductors, AI chips, advanced packagi…",
+   "company": "nbajpai-code",
+   "title": "nbajpai-code/pai：Physical AI research, embodied intelligence, and robotics foundation model refe…",
    "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-25",
    "source": "GitHub",
-   "url": "https://github.com/weltin12138-create/industry-research-portfolio"
+   "url": "https://github.com/nbajpai-code/pai"
   },
   {
    "date": "2026-12-25",
    "category": "开源",
-   "company": "racingemperor",
-   "title": "racingemperor/embodied-generalist-exam：AI4Robot: an interactive website demo for 22 embodied intelligence benchmark ta…",
-   "detail": "★ 0 ｜ 语言：JavaScript ｜ 最近更新：2026-12-25",
+   "company": "sizhet",
+   "title": "sizhet/Embodied-Rational-Reference-Intelligence：Embodied Rational Reference Intelligence (ERRI) - Self-Generation, Growth, Inte…",
+   "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2026-12-25",
    "source": "GitHub",
-   "url": "https://github.com/racingemperor/embodied-generalist-exam"
+   "url": "https://github.com/sizhet/Embodied-Rational-Reference-Intelligence"
   },
   {
    "date": "2026-12-25",
@@ -175,20 +256,110 @@
   {
    "date": "2026-12-25",
    "category": "开源",
+   "company": "weltin12138-create",
+   "title": "weltin12138-create/industry-research-portfolio：Independent cross-industry research: semiconductors, AI chips, advanced packagi…",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-25",
+   "source": "GitHub",
+   "url": "https://github.com/weltin12138-create/industry-research-portfolio"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "开源",
+   "company": "JiaHongZ",
+   "title": "JiaHongZ/embodied_intelligence_paper：",
+   "detail": "★ 1 ｜ 语言：Python ｜ 最近更新：2026-12-25",
+   "source": "GitHub",
+   "url": "https://github.com/JiaHongZ/embodied_intelligence_paper"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "开源",
+   "company": "seochan99",
+   "title": "seochan99/RobotEtiquette：The Same Action in Every Country: Measuring Cultural Etiquette in Language Mode…",
+   "detail": "★ 0 ｜ 语言：TeX ｜ 最近更新：2026-12-26",
+   "source": "GitHub",
+   "url": "https://github.com/seochan99/RobotEtiquette"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "开源",
+   "company": "DanielMcSheehy",
+   "title": "DanielMcSheehy/zero-to-humanoid：Learn robotics by playing: a MuJoCo browser game from basic physics to a full h…",
+   "detail": "★ 0 ｜ 语言：TypeScript ｜ 最近更新：2026-12-25",
+   "source": "GitHub",
+   "url": "https://github.com/DanielMcSheehy/zero-to-humanoid"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "开源",
+   "company": "Dave-he",
+   "title": "Dave-he/RoboticsResearch：持续研究机器人技术(机械臂 / 移动机器人 / 操控 / 导航 / SLAM / 具身智能)的活知识库:每日抓 arXiv / GitHub / 官方博客 →…",
+   "detail": "★ 4 ｜ 语言：Python ｜ 最近更新：2026-12-25",
+   "source": "GitHub",
+   "url": "https://github.com/Dave-he/RoboticsResearch"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "开源",
+   "company": "laddermoon",
+   "title": "laddermoon/combatbench：An open-source platform for benchmarking humanoid robot-to-robot interaction an…",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-25",
+   "source": "GitHub",
+   "url": "https://github.com/laddermoon/combatbench"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "开源",
+   "company": "dylanstechmann",
+   "title": "dylanstechmann/living-settlement-sim：Open-source 3D closed-loop underground research settlement & humanoid robotics …",
+   "detail": "★ 0 ｜ 语言：GDScript ｜ 最近更新：2026-12-25",
+   "source": "GitHub",
+   "url": "https://github.com/dylanstechmann/living-settlement-sim"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
+   "detail": "<p data-vmark=\"5c48\">IT之家 12 月 26 日消息，据外媒 Neowin 报道，当地时间 24 日，同行评审学术期刊《科学》刊登了一项研究。研究人员测试了谷歌、OpenAI 和 Anthropic 等公司旗下的 13 款 AI 模型。医生警告，患者一旦提出异议，AI 聊天机器人往往就会<strong>放弃原本安全的医疗建议</strong>，哪怕患者面临生命危险。</p>…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/047/774.htm"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+   "detail": "<p data-vmark=\"817b\">IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验，<strong>每天必须稳定运行 16 小时</strong>。</p><p data-vmark=\"85e2\">Humanoid 的工业版机器人戴着黑色面罩，双手形…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/047/770.htm"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation",
+   "detail": "作者：Chengcheng Wang、Yuheng Shi、Jinjing Zhao 等｜Generalist bimanual manipulation faces a sharp trade-off between deliberative vision-language planners, which verify long-horizon plans and millimeter tolerances at high prefill cost, and reactive ac…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.40608v1"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "开源",
+   "company": "racingemperor",
+   "title": "racingemperor/embodied-generalist-exam：AI4Robot: an interactive website demo for 22 embodied intelligence benchmark ta…",
+   "detail": "★ 0 ｜ 语言：JavaScript ｜ 最近更新：2026-12-25",
+   "source": "GitHub",
+   "url": "https://github.com/racingemperor/embodied-generalist-exam"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "开源",
    "company": "PAI-SG-Library",
    "title": "PAI-SG-Library/02_Vol_06_AMR_AI_and_Embodied_Intelligence：",
    "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2026-12-25",
    "source": "GitHub",
    "url": "https://github.com/PAI-SG-Library/02_Vol_06_AMR_AI_and_Embodied_Intelligence"
-  },
-  {
-   "date": "2026-12-25",
-   "category": "开源",
-   "company": "sizhet",
-   "title": "sizhet/Embodied-Rational-Reference-Intelligence：Embodied Rational Reference Intelligence (ERRI) - Self-Generation, Growth, Inte…",
-   "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2026-12-25",
-   "source": "GitHub",
-   "url": "https://github.com/sizhet/Embodied-Rational-Reference-Intelligence"
   },
   {
    "date": "2026-12-25",
