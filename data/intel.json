@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T00:44:30Z",
+ "updated_at": "2026-12-27T00:39:40Z",
  "items": [
   {
    "date": "2026-12-24",
@@ -218,13 +218,139 @@
    "url": "http://arxiv.org/abs/2612.40741v1"
   },
   {
-   "date": "2026-12-25",
+   "date": "2026-12-27",
    "category": "开源",
    "company": "avaperez34",
    "title": "avaperez34/embodied-ae：Embodied.ae — Independent UAE Embodied AI & Humanoid Robotics Intelligence Hub …",
-   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-25",
+   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-27",
    "source": "GitHub",
    "url": "https://github.com/avaperez34/embodied-ae"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "开源",
+   "company": "ZJU-OmniAI",
+   "title": "ZJU-OmniAI/.github：ZJU-OmniAI lab profile: embodied intelligence, spatial cognition, multimodal re…",
+   "detail": "★ 1 ｜ 语言：Python ｜ 最近更新：2026-12-26",
+   "source": "GitHub",
+   "url": "https://github.com/ZJU-OmniAI/.github"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "开源",
+   "company": "OMEGA-i",
+   "title": "OMEGA-i/OmegaPlayground：Ω-Playground · Closed-loop simulation and synchronized data collection for embo…",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-26",
+   "source": "GitHub",
+   "url": "https://github.com/OMEGA-i/OmegaPlayground"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "开源",
+   "company": "undefinted",
+   "title": "undefinted/Awesome-Post-Training-Atlas：A structured, continuously updated atlas of post-training research across langu…",
+   "detail": "★ 22 ｜ 语言：Python ｜ 最近更新：2026-12-26",
+   "source": "GitHub",
+   "url": "https://github.com/undefinted/Awesome-Post-Training-Atlas"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "开源",
+   "company": "yunfei-liu-coding",
+   "title": "yunfei-liu-coding/embodied-intelligence-notes：Learning how intelligence understands and acts in the physical world.",
+   "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2026-12-26",
+   "source": "GitHub",
+   "url": "https://github.com/yunfei-liu-coding/embodied-intelligence-notes"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "开源",
+   "company": "zquickm",
+   "title": "zquickm/Embodied_Intelligence：",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-26",
+   "source": "GitHub",
+   "url": "https://github.com/zquickm/Embodied_Intelligence"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "开源",
+   "company": "muni-works",
+   "title": "muni-works/rook：Muni's humanoid robot.",
+   "detail": "★ 0 ｜ 语言：TypeScript ｜ 最近更新：2026-12-27",
+   "source": "GitHub",
+   "url": "https://github.com/muni-works/rook"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "开源",
+   "company": "rmcmurrer81",
+   "title": "rmcmurrer81/Kira：Humanoid female robot",
+   "detail": "★ 0 ｜ 语言：JavaScript ｜ 最近更新：2026-12-26",
+   "source": "GitHub",
+   "url": "https://github.com/rmcmurrer81/Kira"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "开源",
+   "company": "ShuaixinHuang",
+   "title": "ShuaixinHuang/awesome-robotics：🤖 A curated collection of robotics and embodied AI resources, covering VLA mode…",
+   "detail": "★ 16 ｜ 语言：Python ｜ 最近更新：2026-12-26",
+   "source": "GitHub",
+   "url": "https://github.com/ShuaixinHuang/awesome-robotics"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "开源",
+   "company": "gewenbo888",
+   "title": "gewenbo888/humanoid-robots-ranking：",
+   "detail": "★ 0 ｜ 语言：TypeScript ｜ 最近更新：2026-12-26",
+   "source": "GitHub",
+   "url": "https://github.com/gewenbo888/humanoid-robots-ranking"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "开源",
+   "company": "oney-erge",
+   "title": "oney-erge/Creature-Lab：Turn a robot's fall into a regression test: shove a walking policy in MuJoCo, s…",
+   "detail": "★ 2 ｜ 语言：Python ｜ 最近更新：2026-12-26",
+   "source": "GitHub",
+   "url": "https://github.com/oney-erge/Creature-Lab"
+  },
+  {
+   "date": "2026-12-26",
+   "category": "开源",
+   "company": "Dave-he",
+   "title": "Dave-he/RoboticsResearch：持续研究机器人技术(机械臂 / 移动机器人 / 操控 / 导航 / SLAM / 具身智能)的活知识库:每日抓 arXiv / GitHub / 官方博客 →…",
+   "detail": "★ 4 ｜ 语言：Python ｜ 最近更新：2026-12-26",
+   "source": "GitHub",
+   "url": "https://github.com/Dave-he/RoboticsResearch"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "华擎推出 RBK-100 物理 AI 开发套件：自带 NUC BOX-358H 迷你主机、两条机械臂",
+   "detail": "<p data-vmark=\"1837\">IT之家 12 月 27 日消息，华擎近日推出 RBK-100 物理 AI 开发套件，这款产品主打开箱即用，可简化机械臂操作流程，帮助企业用户降低机器人开发门槛。</p><p style=\"text-align: center;\" data-vmark=\"5d77\"><img src=\"https://img.ithome.com/newsuploadf…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/047/999.htm"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型",
+   "detail": "<p data-vmark=\"590a\">IT之家 12 月 26 日消息，据天马微电子官方微博 12 月 24 日消息，天马 AI 机器人智面屏即将全球首发，该屏为机器人专用柔性曲面 OLED 显示屏，将在 2027 年 1 月 6 日–9 日举办的 CES 2027 上亮相。</p><p data-vmark=\"5a05\">官方海报显示，智面屏采用柔性曲面 OLED 方案，可实现 0°–18…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/047/975.htm"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
+   "detail": "<p data-vmark=\"1dd6\">IT之家 12 月 26 日消息，据韩媒每日经济新闻昨日报道，在明年 1 月于拉斯维加斯举办的全球最大 IT 及消费电子展 CES 2027 上，三星电子将展示其自主研发的人形机器人，并带来一场 K-POP 舞蹈表演。</p><p data-vmark=\"c549\">据业内人士透露，三星正筹备在 CES 2027 上进行一场演示：多台人形机器人将伴随韩国…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/047/960.htm"
   },
   {
    "date": "2026-12-25",
@@ -243,15 +369,6 @@
    "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2026-12-25",
    "source": "GitHub",
    "url": "https://github.com/sizhet/Embodied-Rational-Reference-Intelligence"
-  },
-  {
-   "date": "2026-12-25",
-   "category": "开源",
-   "company": "yunfei-liu-coding",
-   "title": "yunfei-liu-coding/embodied-intelligence-notes：Learning how intelligence understands and acts in the physical world.",
-   "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2026-12-25",
-   "source": "GitHub",
-   "url": "https://github.com/yunfei-liu-coding/embodied-intelligence-notes"
   },
   {
    "date": "2026-12-25",
@@ -288,15 +405,6 @@
    "detail": "★ 0 ｜ 语言：TypeScript ｜ 最近更新：2026-12-25",
    "source": "GitHub",
    "url": "https://github.com/DanielMcSheehy/zero-to-humanoid"
-  },
-  {
-   "date": "2026-12-25",
-   "category": "开源",
-   "company": "Dave-he",
-   "title": "Dave-he/RoboticsResearch：持续研究机器人技术(机械臂 / 移动机器人 / 操控 / 导航 / SLAM / 具身智能)的活知识库:每日抓 arXiv / GitHub / 官方博客 →…",
-   "detail": "★ 4 ｜ 语言：Python ｜ 最近更新：2026-12-25",
-   "source": "GitHub",
-   "url": "https://github.com/Dave-he/RoboticsResearch"
   },
   {
    "date": "2026-12-25",
