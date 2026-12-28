@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T00:39:40Z",
+ "updated_at": "2026-12-28T00:44:45Z",
  "items": [
   {
    "date": "2026-12-24",
@@ -220,11 +220,146 @@
   {
    "date": "2026-12-27",
    "category": "开源",
+   "company": "continual-embodied-intelligence-cvpr27",
+   "title": "continual-embodied-intelligence-cvpr27/continual-embodied-intelligence-cvpr27.github.io：Website for the Continual Embodied Intelligence workshop at CVPR 2027",
+   "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2026-12-27",
+   "source": "GitHub",
+   "url": "https://github.com/continual-embodied-intelligence-cvpr27/continual-embodied-intelligence-cvpr27.github.io"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "开源",
    "company": "avaperez34",
    "title": "avaperez34/embodied-ae：Embodied.ae — Independent UAE Embodied AI & Humanoid Robotics Intelligence Hub …",
    "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-27",
    "source": "GitHub",
    "url": "https://github.com/avaperez34/embodied-ae"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "开源",
+   "company": "Futuur33",
+   "title": "Futuur33/Genesis-research：An independent open source research initiative exploring artificial consciousne…",
+   "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2026-12-27",
+   "source": "GitHub",
+   "url": "https://github.com/Futuur33/Genesis-research"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "开源",
+   "company": "Open-X-Humanoid",
+   "title": "Open-X-Humanoid/pelican-unify-2.0-base：Pelican-Unify 2.0 Base: Open-Source Video Foundation Models for Embodied Intell…",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-27",
+   "source": "GitHub",
+   "url": "https://github.com/Open-X-Humanoid/pelican-unify-2.0-base"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "开源",
+   "company": "dexmal",
+   "title": "dexmal/opendm：An Open-World Foundation Model for General-Purpose Embodied Intelligence.",
+   "detail": "★ 2582 ｜ 语言：Python ｜ 最近更新：2026-12-27",
+   "source": "GitHub",
+   "url": "https://github.com/dexmal/opendm"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "开源",
+   "company": "OMEGA-i",
+   "title": "OMEGA-i/OmegaPlayground：Ω-Playground · Closed-loop simulation and synchronized data collection for embo…",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-27",
+   "source": "GitHub",
+   "url": "https://github.com/OMEGA-i/OmegaPlayground"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "开源",
+   "company": "JerryPlain",
+   "title": "JerryPlain/TalosWBC：Whole-body humanoid control from push recovery to one-leg squats: one controlle…",
+   "detail": "★ 1 ｜ 语言：Python ｜ 最近更新：2026-12-27",
+   "source": "GitHub",
+   "url": "https://github.com/JerryPlain/TalosWBC"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "开源",
+   "company": "nate4569hk-web",
+   "title": "nate4569hk-web/logistics-automation-explainer：Animated explainer videos on warehouse robotics (AMR/AGV) and humanoid robots —…",
+   "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2026-12-27",
+   "source": "GitHub",
+   "url": "https://github.com/nate4569hk-web/logistics-automation-explainer"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "开源",
+   "company": "DragonelRoland",
+   "title": "DragonelRoland/united-humanoids：Which parts run short as humanoid robots scale, and at what volume. Every numbe…",
+   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-27",
+   "source": "GitHub",
+   "url": "https://github.com/DragonelRoland/united-humanoids"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "开源",
+   "company": "Dave-he",
+   "title": "Dave-he/RoboticsResearch：持续研究机器人技术(机械臂 / 移动机器人 / 操控 / 导航 / SLAM / 具身智能)的活知识库:每日抓 arXiv / GitHub / 官方博客 →…",
+   "detail": "★ 4 ｜ 语言：Python ｜ 最近更新：2026-12-27",
+   "source": "GitHub",
+   "url": "https://github.com/Dave-he/RoboticsResearch"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "开源",
+   "company": "benjiesiegel1414",
+   "title": "benjiesiegel1414/robotetfs：RobotETFs.com: every robotics, humanoid and automatin ETF, ranked and compared",
+   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-27",
+   "source": "GitHub",
+   "url": "https://github.com/benjiesiegel1414/robotetfs"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "开源",
+   "company": "muni-works",
+   "title": "muni-works/rook：Muni's humanoid robot.",
+   "detail": "★ 0 ｜ 语言：TypeScript ｜ 最近更新：2026-12-28",
+   "source": "GitHub",
+   "url": "https://github.com/muni-works/rook"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "初代《刺猬索尼克》源代码流出，系列作品联合制作者中裕司证实游戏“曾计划提供音乐测试房间”但最终被砍",
+   "detail": "<p data-vmark=\"1c60\">IT之家 12 月 28 日消息，知名游戏保存组织 The Hidden Palace 近期获得了备受关注的《刺猬索尼克》《刺猬索尼克 2》以及《Dr. Robotnik's Mean Bean Machine》三款游戏的源代码。随着这些长期受到玩家关注的经典游戏开发资料公开，粉丝开始深入挖掘其中隐藏的内容，包括此前长期存在于传闻中的角色精灵图。</p>…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/273.htm"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "智元机器人 12 月 29 日首发超拟人智能机器人 NORA，号称“全球首个具身偶像”",
+   "detail": "<p data-vmark=\"4ec1\">IT之家 12 月 27 日消息，智元机器人今日发布预告，宣布将于 12 月 29 日 14:30 首发超拟人高阶智能机器人 NORA，官方称其为“全球首个具身偶像”。</p><p style=\"text-align: center;\" data-vmark=\"677e\"><img src=\"https://img.ithome.com/newsuplo…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/237.htm"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "比亚迪追加投资地平线：潜在投资总金额约 1 亿美元，双方签署战略合作框架协议",
+   "detail": "<p data-vmark=\"c6cb\">IT之家 12 月 27 日消息，地平线 Horizon Robotics 今日在港交所公告，于 2026 年 12 月 25 日，与比亚迪股份有限公司签署战略合作框架协议。</p><p data-vmark=\"4a7b\">地平线与比亚迪拟在汽车智能化技术与产品领域既有合作基础上，升级成为全方位战略合作关系，<strong>覆盖先进技术研发、新兴领域探索…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/217.htm"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力",
+   "detail": "<p data-vmark=\"347d\">IT之家 12 月 27 日消息，据金融时报今日报道，日本川崎重工首席执行官桥本康彦表示，人形机器人恐怕会陷入“样样通，样样松”的境地。</p><p data-vmark=\"d9a8\">他认为，中美企业竞相开发用于工厂大规模生产的人形机器人，<strong>这种竞争“几乎毫无意义”</strong>；他还对这一人工智能投资热门领域背后的商业逻辑提出了质疑…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/206.htm"
   },
   {
    "date": "2026-12-26",
@@ -234,15 +369,6 @@
    "detail": "★ 1 ｜ 语言：Python ｜ 最近更新：2026-12-26",
    "source": "GitHub",
    "url": "https://github.com/ZJU-OmniAI/.github"
-  },
-  {
-   "date": "2026-12-26",
-   "category": "开源",
-   "company": "OMEGA-i",
-   "title": "OMEGA-i/OmegaPlayground：Ω-Playground · Closed-loop simulation and synchronized data collection for embo…",
-   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-26",
-   "source": "GitHub",
-   "url": "https://github.com/OMEGA-i/OmegaPlayground"
   },
   {
    "date": "2026-12-26",
@@ -270,15 +396,6 @@
    "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-26",
    "source": "GitHub",
    "url": "https://github.com/zquickm/Embodied_Intelligence"
-  },
-  {
-   "date": "2026-12-27",
-   "category": "开源",
-   "company": "muni-works",
-   "title": "muni-works/rook：Muni's humanoid robot.",
-   "detail": "★ 0 ｜ 语言：TypeScript ｜ 最近更新：2026-12-27",
-   "source": "GitHub",
-   "url": "https://github.com/muni-works/rook"
   },
   {
    "date": "2026-12-26",
@@ -315,15 +432,6 @@
    "detail": "★ 2 ｜ 语言：Python ｜ 最近更新：2026-12-26",
    "source": "GitHub",
    "url": "https://github.com/oney-erge/Creature-Lab"
-  },
-  {
-   "date": "2026-12-26",
-   "category": "开源",
-   "company": "Dave-he",
-   "title": "Dave-he/RoboticsResearch：持续研究机器人技术(机械臂 / 移动机器人 / 操控 / 导航 / SLAM / 具身智能)的活知识库:每日抓 arXiv / GitHub / 官方博客 →…",
-   "detail": "★ 4 ｜ 语言：Python ｜ 最近更新：2026-12-26",
-   "source": "GitHub",
-   "url": "https://github.com/Dave-he/RoboticsResearch"
   },
   {
    "date": "2026-12-27",
@@ -513,15 +621,6 @@
    "detail": "★ 4894 ｜ 语言：Python ｜ 最近更新：2026-12-25",
    "source": "GitHub",
    "url": "https://github.com/dimensionalOS/dimos"
-  },
-  {
-   "date": "2026-12-25",
-   "category": "开源",
-   "company": "benjiesiegel1414",
-   "title": "benjiesiegel1414/robotetfs：RobotETFs.com: every robotics, humanoid and automatin ETF, ranked and compared",
-   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-25",
-   "source": "GitHub",
-   "url": "https://github.com/benjiesiegel1414/robotetfs"
   },
   {
    "date": "2026-12-24",
