@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T00:44:45Z",
+ "updated_at": "2026-12-29T01:10:03Z",
  "items": [
   {
    "date": "2026-12-24",
@@ -218,6 +218,132 @@
    "url": "http://arxiv.org/abs/2612.40741v1"
   },
   {
+   "date": "2026-12-29",
+   "category": "开源",
+   "company": "s2h22",
+   "title": "s2h22/Sehee_Jason_Jung：Sehee Jung: teaching machines to understand the human body, from computer visio…",
+   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-29",
+   "source": "GitHub",
+   "url": "https://github.com/s2h22/Sehee_Jason_Jung"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "开源",
+   "company": "Brainstaind-Dev",
+   "title": "Brainstaind-Dev/GrokBuild：embodied Intelligence Research",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-28",
+   "source": "GitHub",
+   "url": "https://github.com/Brainstaind-Dev/GrokBuild"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "开源",
+   "company": "zaitianzhiya",
+   "title": "zaitianzhiya/embodied-intelligence-weekly：Weekly digest for embodied-intelligence-weekly",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-28",
+   "source": "GitHub",
+   "url": "https://github.com/zaitianzhiya/embodied-intelligence-weekly"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "开源",
+   "company": "FrankGraen",
+   "title": "FrankGraen/FrankGraen.github.io：World Action Model (WAM) research and embodied intelligence | Personal website",
+   "detail": "★ 0 ｜ 语言：Astro ｜ 最近更新：2026-12-28",
+   "source": "GitHub",
+   "url": "https://github.com/FrankGraen/FrankGraen.github.io"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "开源",
+   "company": "pgeedh",
+   "title": "pgeedh/WorldLab-RoboticsExamples：WorldLab Robotics Examples is the definitive resource for bridging the gap betw…",
+   "detail": "★ 7 ｜ 语言：Python ｜ 最近更新：2026-12-28",
+   "source": "GitHub",
+   "url": "https://github.com/pgeedh/WorldLab-RoboticsExamples"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "开源",
+   "company": "undefinted",
+   "title": "undefinted/Awesome-Post-Training-Atlas：A structured, continuously updated atlas of post-training research across langu…",
+   "detail": "★ 22 ｜ 语言：Python ｜ 最近更新：2026-12-28",
+   "source": "GitHub",
+   "url": "https://github.com/undefinted/Awesome-Post-Training-Atlas"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "开源",
+   "company": "lms199909",
+   "title": "lms199909/hierarchical-hybrid-action-ladder-climbing：Hierarchical hybrid-action reinforcement learning for humanoid robot inclined l…",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-29",
+   "source": "GitHub",
+   "url": "https://github.com/lms199909/hierarchical-hybrid-action-ladder-climbing"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "开源",
+   "company": "dylanstechmann",
+   "title": "dylanstechmann/living-settlement-sim：Open-source 3D closed-loop underground research settlement & humanoid robotics …",
+   "detail": "★ 0 ｜ 语言：GDScript ｜ 最近更新：2026-12-29",
+   "source": "GitHub",
+   "url": "https://github.com/dylanstechmann/living-settlement-sim"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "开源",
+   "company": "dimensionalOS",
+   "title": "dimensionalOS/dimos：Dimensional is the agentic operating system for physical space. Command humanoi…",
+   "detail": "★ 4903 ｜ 语言：Python ｜ 最近更新：2026-12-29",
+   "source": "GitHub",
+   "url": "https://github.com/dimensionalOS/dimos"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "开源",
+   "company": "mcpmessenger",
+   "title": "mcpmessenger/shackleton-2030：Shackleton 2030 - a Godot VR game for the PICO Space Program: you are a humanoi…",
+   "detail": "★ 0 ｜ 语言：GDScript ｜ 最近更新：2026-12-28",
+   "source": "GitHub",
+   "url": "https://github.com/mcpmessenger/shackleton-2030"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "开源",
+   "company": "MaxwellProfit",
+   "title": "MaxwellProfit/humanoid-robots-monitor：Daily humanoid robotics monitoring digest (feeds → dedupe → dashboard)",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-28",
+   "source": "GitHub",
+   "url": "https://github.com/MaxwellProfit/humanoid-robots-monitor"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "开源",
+   "company": "Dave-he",
+   "title": "Dave-he/RoboticsResearch：持续研究机器人技术(机械臂 / 移动机器人 / 操控 / 导航 / SLAM / 具身智能)的活知识库:每日抓 arXiv / GitHub / 官方博客 →…",
+   "detail": "★ 4 ｜ 语言：Python ｜ 最近更新：2026-12-28",
+   "source": "GitHub",
+   "url": "https://github.com/Dave-he/RoboticsResearch"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
+   "detail": "<p data-vmark=\"7d7d\">IT之家 12 月 28 日消息，据美通社（PR Newswire）于美国东部时间 12 月 28 日发布的官方新闻稿，LG Innotek CEO 文赫洙（Moon Hyuksoo）当天宣布将参加 CES 2027 消费电子展，发布多款面向物理 AI（Physical AI）时代的机器人与自动驾驶创新解决方案。</p><p style=\"text-al…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/808.htm"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
+   "detail": "<p data-vmark=\"6afc\">IT之家 12 月 28 日消息，腾讯混元今日公布了物理世界智能体研究成果 Hypa（Hunyuan Physical Agent），探索将通用 AI 智能体从数字世界拓展至物理世界的方法，并基于 Hy4 基座模型训练出了专门面向机器人操作的 Hy4-Hypa 模型。</p><p style=\"text-align: center;\" data-vmar…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/787.htm"
+  },
+  {
    "date": "2026-12-27",
    "category": "开源",
    "company": "continual-embodied-intelligence-cvpr27",
@@ -301,15 +427,6 @@
   {
    "date": "2026-12-27",
    "category": "开源",
-   "company": "Dave-he",
-   "title": "Dave-he/RoboticsResearch：持续研究机器人技术(机械臂 / 移动机器人 / 操控 / 导航 / SLAM / 具身智能)的活知识库:每日抓 arXiv / GitHub / 官方博客 →…",
-   "detail": "★ 4 ｜ 语言：Python ｜ 最近更新：2026-12-27",
-   "source": "GitHub",
-   "url": "https://github.com/Dave-he/RoboticsResearch"
-  },
-  {
-   "date": "2026-12-27",
-   "category": "开源",
    "company": "benjiesiegel1414",
    "title": "benjiesiegel1414/robotetfs：RobotETFs.com: every robotics, humanoid and automatin ETF, ranked and compared",
    "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-27",
@@ -369,15 +486,6 @@
    "detail": "★ 1 ｜ 语言：Python ｜ 最近更新：2026-12-26",
    "source": "GitHub",
    "url": "https://github.com/ZJU-OmniAI/.github"
-  },
-  {
-   "date": "2026-12-26",
-   "category": "开源",
-   "company": "undefinted",
-   "title": "undefinted/Awesome-Post-Training-Atlas：A structured, continuously updated atlas of post-training research across langu…",
-   "detail": "★ 22 ｜ 语言：Python ｜ 最近更新：2026-12-26",
-   "source": "GitHub",
-   "url": "https://github.com/undefinted/Awesome-Post-Training-Atlas"
   },
   {
    "date": "2026-12-26",
@@ -524,15 +632,6 @@
    "url": "https://github.com/laddermoon/combatbench"
   },
   {
-   "date": "2026-12-25",
-   "category": "开源",
-   "company": "dylanstechmann",
-   "title": "dylanstechmann/living-settlement-sim：Open-source 3D closed-loop underground research settlement & humanoid robotics …",
-   "detail": "★ 0 ｜ 语言：GDScript ｜ 最近更新：2026-12-25",
-   "source": "GitHub",
-   "url": "https://github.com/dylanstechmann/living-settlement-sim"
-  },
-  {
    "date": "2026-12-26",
    "category": "媒体",
    "company": "IT之家",
@@ -612,15 +711,6 @@
    "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-25",
    "source": "GitHub",
    "url": "https://github.com/displague/robot"
-  },
-  {
-   "date": "2026-12-25",
-   "category": "开源",
-   "company": "dimensionalOS",
-   "title": "dimensionalOS/dimos：Dimensional is the agentic operating system for physical space. Command humanoi…",
-   "detail": "★ 4894 ｜ 语言：Python ｜ 最近更新：2026-12-25",
-   "source": "GitHub",
-   "url": "https://github.com/dimensionalOS/dimos"
   },
   {
    "date": "2026-12-24",
