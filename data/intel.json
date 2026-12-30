@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-29T01:10:03Z",
+ "updated_at": "2026-12-30T00:42:16Z",
  "items": [
+  {
+   "date": "2026-12-28",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "$η_0$-RL Towards General Embodied Intelligence",
+   "detail": "作者： OpenETA Team｜Building embodied agents that generalize reliably across tasks, environments, and robots has long centered on specialist policies trained from robot demonstrations. Recent frontier multimodal agents …",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.45317v1"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "RoboFlywheel: Towards a Data-Centric Foundation for Embodied AI",
+   "detail": "作者：Bo Zhao、Chaojian Li、Cong Yan 等｜As embodied intelligence cycles through new model architectures and training paradigms, one question remains fundamental: what makes embodied data effective? We present RoboFlywheel, an open, reprodu…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.44705v1"
+  },
   {
    "date": "2026-12-24",
    "category": "论文",
@@ -9,6 +27,15 @@
    "detail": "作者：Yuquan Xue、Chuanrui Zhang、Zhiliang Zhu 等｜World models are rapidly emerging as a foundation for embodied intelligence, enabling candidate robot behaviors to be simulated and evaluated. However, perceptually realistic prediction do not guaran…",
    "source": "arXiv",
    "url": "http://arxiv.org/abs/2612.40834v1"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "CounterPhys: Benchmarking Physical Intuition in Multi-Mechanism Counterfactual Video Reasoning",
+   "detail": "作者：Lijing Luo、Ruizhe Zhou、Kun Xiang 等｜Evaluating intuitive physics in multimodal foundation models is essential for assessing their readiness for embodied intelligence and world modeling. However, existing benchmarks often rely on simpli…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.43170v1"
   },
   {
    "date": "2026-12-23",
@@ -47,6 +74,294 @@
    "url": "http://arxiv.org/abs/2612.35352v1"
   },
   {
+   "date": "2026-12-28",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition",
+   "detail": "作者：Yoontae Cho、Junhyek Han、Beomjoon Kim｜To work in human environments, humanoid robots must traverse scenes that constrain the whole body, such as ladders, hurdle courses, and windows. Since such traversal is hard to learn from a sparse ta…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.44993v1"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+   "detail": "作者：Jiakun Zheng、Zehao Yu、Feng Jian 等｜Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse t…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.44265v1"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence",
+   "detail": "作者：Pengyu Mo、Po-Yun Cheng、Chao-Chin Cheng 等｜Many everyday tasks in human environments require coordinated whole-body motion of legs and hands. Humanoid robots are well suited to these tasks because their embodiment fits spaces and objects desi…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.44088v1"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots",
+   "detail": "作者：Huichan Seo｜Language models increasingly plan the actions of robots, including humanoids that work in homes. There, the polite action depends on the country: a gift is usually opened in front of the giver in Ger…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.43528v1"
+  },
+  {
+   "date": "2026-12-27",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots",
+   "detail": "作者：Yan Gong、Zheng Chu、Hari Mohan Pandey 等｜LLM agents such as Codex and OpenCode live in the world of software. We extend them into the physical world by giving them a body. An off-the-shelf command-line (CLI) agent can then operate a full hu…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.43096v1"
+  },
+  {
+   "date": "2026-12-25",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids",
+   "detail": "作者：Yuebo Tan、Chuang Cheng、Yanze Yuan 等｜Brachiation complements legged locomotion by letting humanoid robots cross obstructed ground using overhead supports. With limited arm strength and short contact-switching windows, however, coordinat…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.41686v1"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use",
+   "detail": "作者：Michael Danner、Jan Weber、Bakir Hadžić 等｜Service robots are increasingly deployed in human-shared environments to provide orientation, information, and guidance. Their successful integration depends not only on technical performance, but al…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.40767v1"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+   "detail": "作者：Yingji Zhong、Xiaoji Zheng、Xiaoyang Guo 等｜Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.40603v1"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+   "detail": "作者：Chongyu Fan、Gaowen Liu、Ramana Rao Kompella 等｜Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) an…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.45377v1"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control",
+   "detail": "作者：Chujie Wang、Yuhao Pan、Sibo He 等｜General-purpose vision-language models (VLMs) offer strong semantic understanding and reasoning, yet their high inference latency and potential for harmful interventions limit their deployment in rea…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.45130v1"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control",
+   "detail": "作者： AI2 Robotics XLab Team｜Scaling generalist vision-language-action (VLA) foundation models to diverse robots and long-horizon real-world tasks requires more than raw data volume. Existing policies remain constrained by noisy…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.45040v1"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation",
+   "detail": "作者：Hai Yang、Anqing Jiang、Wenliang Su 等｜A robot can finish a task by pushing past a hand. It can also turn on a stove without touching the hand resting on the burner. We introduce RoboNCAP, a simulation protocol that adapts three ideas fro…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.44596v1"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
+   "detail": "作者：Jiacheng Sui、Zhongxu Sun、Zhicheng Liu 等｜Real-time visual control requires balancing deliberate reasoning against strict reaction budgets. Existing vision-language-action (VLA) policies face a sharp trade-off: autoregressive controllers suf…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.44595v1"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies",
+   "detail": "作者：Itamar Eliakim、Yoni Birman｜Some vision-language-action (VLA) policies encode a robot's joint and gripper measurements in the same token sequence as the task instruction. Of 30,641 public LeRobot checkpoints we classified on th…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.44514v1"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization",
+   "detail": "作者：Guojin Zhong、Weiyao Zhang、Xingyao Lin 等｜Human-in-the-Loop Reinforcement Learning (HiL-RL) offers a practical route for adapting Vision-Language-Action (VLA) models through real-world interaction guided by human interventions. Yet effective…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.44465v1"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "开源",
+   "company": "s2h22",
+   "title": "s2h22/Sehee_Jason_Jung：Sehee Jung, postdoc at KAIST. Computer vision, then ergonomics, now robotics an…",
+   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-30",
+   "source": "GitHub",
+   "url": "https://github.com/s2h22/Sehee_Jason_Jung"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "开源",
+   "company": "NickOrtiz",
+   "title": "NickOrtiz/swarm：Swarm: a platform for embodied intelligence. Mote is a nonverbal particle compa…",
+   "detail": "★ 0 ｜ 语言：TypeScript ｜ 最近更新：2026-12-29",
+   "source": "GitHub",
+   "url": "https://github.com/NickOrtiz/swarm"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "开源",
+   "company": "Brainstaind-Dev",
+   "title": "Brainstaind-Dev/GrokBuild：embodied Intelligence Research",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-29",
+   "source": "GitHub",
+   "url": "https://github.com/Brainstaind-Dev/GrokBuild"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "开源",
+   "company": "maciverlab",
+   "title": "maciverlab/physical_intelligence_EAI：Course materials for Physical Intelligence and Embodied AI",
+   "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2026-12-29",
+   "source": "GitHub",
+   "url": "https://github.com/maciverlab/physical_intelligence_EAI"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "开源",
+   "company": "eugenewang5425",
+   "title": "eugenewang5425/eugenewang5425：Spatial intelligence -> Robotics: GIS graduate building an embodied-AI learning…",
+   "detail": "★ 1 ｜ 语言：Python ｜ 最近更新：2026-12-29",
+   "source": "GitHub",
+   "url": "https://github.com/eugenewang5425/eugenewang5425"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "开源",
+   "company": "WURO-AI",
+   "title": "WURO-AI/WURO-AI.github.io：WURO · World Understanding and Robotics. A research initiative for embodied int…",
+   "detail": "★ 0 ｜ 语言：CSS ｜ 最近更新：2026-12-29",
+   "source": "GitHub",
+   "url": "https://github.com/WURO-AI/WURO-AI.github.io"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "开源",
+   "company": "HariSetti9",
+   "title": "HariSetti9/OMNISKILL-UGSRS：OMNISKILL is a MuJoCo-based robotics research project exploring cross-humanoid …",
+   "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2026-12-30",
+   "source": "GitHub",
+   "url": "https://github.com/HariSetti9/OMNISKILL-UGSRS"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "开源",
+   "company": "maxim-paradise",
+   "title": "maxim-paradise/above-the-net：4 v 4 volleyball with Unitree G1 humanoid robots, in the browser. One match, on…",
+   "detail": "★ 0 ｜ 语言：JavaScript ｜ 最近更新：2026-12-30",
+   "source": "GitHub",
+   "url": "https://github.com/maxim-paradise/above-the-net"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "开源",
+   "company": "Dave-he",
+   "title": "Dave-he/RoboticsResearch：持续研究机器人技术(机械臂 / 移动机器人 / 操控 / 导航 / SLAM / 具身智能)的活知识库:每日抓 arXiv / GitHub / 官方博客 →…",
+   "detail": "★ 4 ｜ 语言：Python ｜ 最近更新：2026-12-29",
+   "source": "GitHub",
+   "url": "https://github.com/Dave-he/RoboticsResearch"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "开源",
+   "company": "Dy5onNull",
+   "title": "Dy5onNull/edge-hill-unitree-r1-humanoid-robot-social-and-assistive-medical-robotics-project：The aim of this project is to install several models onto the Unitree R1 Within…",
+   "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2026-12-29",
+   "source": "GitHub",
+   "url": "https://github.com/Dy5onNull/edge-hill-unitree-r1-humanoid-robot-social-and-assistive-medical-robotics-project"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "开源",
+   "company": "OpenG1Humanoid",
+   "title": "OpenG1Humanoid/humanoid：Repo for the building and construction of the humanoid robot",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-29",
+   "source": "GitHub",
+   "url": "https://github.com/OpenG1Humanoid/humanoid"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "开源",
+   "company": "benjiesiegel1414",
+   "title": "benjiesiegel1414/robotetfs：RobotETFs.com: every robotics, humanoid and automatin ETF, ranked and compared",
+   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-29",
+   "source": "GitHub",
+   "url": "https://github.com/benjiesiegel1414/robotetfs"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "媒体",
+   "company": "量子位",
+   "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+   "detail": "教机器人新本领，只需三步",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/519999.html"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "三星打破子公司 20 年铁饭碗，首次引入外部强援研发超级“内存挑拣机器人”",
+   "detail": "<p data-vmark=\"ed22\">IT之家 12 月 30 日消息，韩媒 The Elec 昨日（12 月 29 日）发布博文，报道称三星携手 TechWing 联合开发新一代内存测试分选机，<strong>有望终结 Semes 长达二十余年的独家供应格局。</strong></p><p data-vmark=\"975a\">IT之家注：内存测试分选机（Memory Test Handle…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/049/456.htm"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
+   "detail": "<p data-vmark=\"5894\">IT之家 12 月 30 日消息，小鹏汽车创始人兼 CEO 何小鹏在接受外媒 TechCrunch 采访时提出预测，再过三到四年，公司的人形机器人业务就能比汽车业务赚更多钱。</p><p data-vmark=\"d317\">北京时间今天（30 日）凌晨公开的采访提到，小鹏早在 2018 年就开始布局机器人领域，至今开发了多代四足和双足机器人。过去三到四年…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/049/446.htm"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付",
+   "detail": "<p data-vmark=\"976a\">IT之家 12 月 29 日消息，乐享科技旗下 Zeroth 元点机器人今日在苏州举行 5,000 台人形机器人量产下线交付仪式。官方表示，这一节点标志着<strong>元点 M1 成为全球首款达成这一量产规模的消费级人形机器人</strong><strong>。</strong></p><p style=\"text-align: center;\" da…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/049/430.htm"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "瑞莎推出 2499 元 mcDuck 开源双足机器人开发套件：ZERO 3W 主控、15 颗 TTL 舵机，同步推出五款配件",
+   "detail": "<p data-vmark=\"a74f\">IT之家 12 月 29 日消息，开源硬件厂商瑞莎（Radxa）昨日宣布推出 mcDuck 开源双足机器人开发套件并开放预售，预售价 2499 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/hOmdZAC\" target=\"_blank\" data-wapurl=\"https:/…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/049/419.htm"
+  },
+  {
    "date": "2026-12-21",
    "category": "论文",
    "company": "arXiv",
@@ -72,24 +387,6 @@
    "detail": "作者：Heqing Yang、Yang Yi、Zitong Bai 等｜Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or …",
    "source": "arXiv",
    "url": "http://arxiv.org/abs/2612.34004v1"
-  },
-  {
-   "date": "2026-12-24",
-   "category": "论文",
-   "company": "arXiv",
-   "title": "Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use",
-   "detail": "作者：Michael Danner、Jan Weber、Bakir Hadžić 等｜Service robots are increasingly deployed in human-shared environments to provide orientation, information, and guidance. Their successful integration depends not only on technical performance, but al…",
-   "source": "arXiv",
-   "url": "http://arxiv.org/abs/2612.40767v1"
-  },
-  {
-   "date": "2026-12-24",
-   "category": "论文",
-   "company": "arXiv",
-   "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
-   "detail": "作者：Yingji Zhong、Xiaoji Zheng、Xiaoyang Guo 等｜Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that…",
-   "source": "arXiv",
-   "url": "http://arxiv.org/abs/2612.40603v1"
   },
   {
    "date": "2026-12-23",
@@ -218,24 +515,6 @@
    "url": "http://arxiv.org/abs/2612.40741v1"
   },
   {
-   "date": "2026-12-29",
-   "category": "开源",
-   "company": "s2h22",
-   "title": "s2h22/Sehee_Jason_Jung：Sehee Jung: teaching machines to understand the human body, from computer visio…",
-   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-29",
-   "source": "GitHub",
-   "url": "https://github.com/s2h22/Sehee_Jason_Jung"
-  },
-  {
-   "date": "2026-12-28",
-   "category": "开源",
-   "company": "Brainstaind-Dev",
-   "title": "Brainstaind-Dev/GrokBuild：embodied Intelligence Research",
-   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-28",
-   "source": "GitHub",
-   "url": "https://github.com/Brainstaind-Dev/GrokBuild"
-  },
-  {
    "date": "2026-12-28",
    "category": "开源",
    "company": "zaitianzhiya",
@@ -315,15 +594,6 @@
    "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-28",
    "source": "GitHub",
    "url": "https://github.com/MaxwellProfit/humanoid-robots-monitor"
-  },
-  {
-   "date": "2026-12-28",
-   "category": "开源",
-   "company": "Dave-he",
-   "title": "Dave-he/RoboticsResearch：持续研究机器人技术(机械臂 / 移动机器人 / 操控 / 导航 / SLAM / 具身智能)的活知识库:每日抓 arXiv / GitHub / 官方博客 →…",
-   "detail": "★ 4 ｜ 语言：Python ｜ 最近更新：2026-12-28",
-   "source": "GitHub",
-   "url": "https://github.com/Dave-he/RoboticsResearch"
   },
   {
    "date": "2026-12-29",
@@ -423,15 +693,6 @@
    "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-27",
    "source": "GitHub",
    "url": "https://github.com/DragonelRoland/united-humanoids"
-  },
-  {
-   "date": "2026-12-27",
-   "category": "开源",
-   "company": "benjiesiegel1414",
-   "title": "benjiesiegel1414/robotetfs：RobotETFs.com: every robotics, humanoid and automatin ETF, ranked and compared",
-   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-27",
-   "source": "GitHub",
-   "url": "https://github.com/benjiesiegel1414/robotetfs"
   },
   {
    "date": "2026-12-28",
