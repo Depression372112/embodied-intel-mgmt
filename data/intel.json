@@ -1,6 +1,42 @@
 {
- "updated_at": "2026-12-30T00:42:16Z",
+ "updated_at": "2026-12-31T00:40:21Z",
  "items": [
+  {
+   "date": "2026-12-29",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes",
+   "detail": "作者：Zhuowen Yin、Hongwei Wen、Zirui Wu 等｜Recent advances in embodied intelligence have significantly enhanced the perception, reasoning, and physical interaction capabilities of robotic systems. However, evaluating the risks and reliability…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.46049v1"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "One Action Protocol for All Robots",
+   "detail": "作者：Fengxiaoxiao Li、Chao Liang、Xu Huang 等｜Scaling embodied intelligence requires not only stronger foundation-model agents (System2) and policies (System1), but also a shared physical execution layer (System0) that generalizes across robots …",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.45982v1"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay",
+   "detail": "作者：Yilu Sun、Weicheng Fang、Chengbing Ying 等｜Pretrained video models offer a promising approach to modeling robot-environment interactions in embodied intelligence by synthesizing future scenes from robot actions. However, video models can gene…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.45857v1"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Capacity Limits of Embodied Communication via Coherent Sensing",
+   "detail": "作者：Runxin Zhang、Yulin Shao｜The convergence of embodied intelligence and pervasive sensing infrastructure opens up a new paradigm for information exchange: embodied communication, in which an agent encodes messages in its physi…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.45809v1"
+  },
   {
    "date": "2026-12-28",
    "category": "论文",
@@ -38,40 +74,13 @@
    "url": "http://arxiv.org/abs/2612.43170v1"
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-29",
    "category": "论文",
    "company": "arXiv",
-   "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
-   "detail": "作者：Wanshui Gan、Jinghao Yan、Kaixu Chen 等｜We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs …",
+   "title": "OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree",
+   "detail": "作者：Ziming Wang、Wei Sui、Chuanchen Luo 等｜General-purpose humanoid robots require motion-tracking policies capable of executing a broad repertoire of whole-body behaviors. However, jointly training a single policy on heterogeneous motions of…",
    "source": "arXiv",
-   "url": "http://arxiv.org/abs/2612.39846v1"
-  },
-  {
-   "date": "2026-12-22",
-   "category": "论文",
-   "company": "arXiv",
-   "title": "BBM: Brain-Body Models for Real-Time Embodied Intelligence",
-   "detail": "作者：Haoran Lv、Yongchang Yu、Manqin Wang 等｜Autoregressive language models condition on a fixed input per turn and define no distribution over whether to act at a given moment. End-to-end embodied models couple cognition and motor control: act…",
-   "source": "arXiv",
-   "url": "http://arxiv.org/abs/2612.36600v1"
-  },
-  {
-   "date": "2026-12-21",
-   "category": "论文",
-   "company": "arXiv",
-   "title": "Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge",
-   "detail": "作者： Huawei Noah EAI Team｜What forms can scaling take in embodied intelligence? Modern discussions of scaling have largely centered on increasing training data, neural network size, and computation. Yet an earlier tradition i…",
-   "source": "arXiv",
-   "url": "http://arxiv.org/abs/2612.35965v1"
-  },
-  {
-   "date": "2026-12-21",
-   "category": "论文",
-   "company": "arXiv",
-   "title": "RoboVIF: Do Robots Follow What They Are Shown?",
-   "detail": "作者：Yuyang Liu、Xueguang Lyu、Yang Gao｜A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF…",
-   "source": "arXiv",
-   "url": "http://arxiv.org/abs/2612.35352v1"
+   "url": "http://arxiv.org/abs/2612.46645v1"
   },
   {
    "date": "2026-12-28",
@@ -89,7 +98,7 @@
    "title": "Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
    "detail": "作者：Jiakun Zheng、Zehao Yu、Feng Jian 等｜Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse t…",
    "source": "arXiv",
-   "url": "http://arxiv.org/abs/2612.44265v1"
+   "url": "http://arxiv.org/abs/2612.44265v2"
   },
   {
    "date": "2026-12-28",
@@ -135,6 +144,303 @@
    "detail": "作者：Michael Danner、Jan Weber、Bakir Hadžić 等｜Service robots are increasingly deployed in human-shared environments to provide orientation, information, and guidance. Their successful integration depends not only on technical performance, but al…",
    "source": "arXiv",
    "url": "http://arxiv.org/abs/2612.40767v1"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "When and How to Apply Visual Instructions for Vision-Language-Action Models",
+   "detail": "作者：Aleksander Wojsz、Franciszek Sobota、Marek Cygan 等｜Vision-Language-Action (VLA) models require precise task instructions to reliably control robots. Visual instructions can reduce the ambiguity of language inputs and improve steerability by marking t…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.46896v1"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
+   "detail": "作者：Mingxi Jiang、Zikang Chen、Xinran Yu 等｜Self-training from verifiable outcome rewards has substantially improved the reasoning capabilities of large language models, yet directly applying this paradigm to recursive self-improvement (RSI) o…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.46774v1"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "RegICL: In-Context Robot Learning with Region-Level Retrieval",
+   "detail": "作者：Ningwei Bai、Zonghao Yan、Jiarui Li 等｜In-context robot policies adapt to new tasks by conditioning on retrieved demonstrations, without parameter updates. Whole-image retrieval, however, does not indicate which object to manipulate or wh…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.46574v1"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding",
+   "detail": "作者：Yanyan Zhang、Xinpeng Li、Wang Yang 等｜Vision-Language-Action (VLA) models offer flexible robotic manipulation, yet struggle with altered or missing spatial cues including viewpoint shifts and occlusions. Existing approaches based on visu…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.46521v1"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models",
+   "detail": "作者：Huawei Ji、Siting Wang、Yuanhao Sun 等｜Memory-dependent manipulation requires robots to act on visual cues that are no longer observable. Existing memory-augmented vision-language-action (VLA) models retrieve history from an external memo…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.46477v1"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Deixis: Following Counterfactual Robot Instructions through Two Points",
+   "detail": "作者：Zijie Jin、Shuai Zhao、Chaomin Huang 等｜Vision-language-action models fine-tuned on robot demonstrations often ignore the instruction. Asked to pick up a ramekin where they were trained to move a bowl, they move the bowl. Deixis, named aft…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.46275v1"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
+   "detail": "作者：Yihuan Wang、Zhiqi Xia、Zihe Wang 等｜Anticipating scene evolution can improve autonomous driving, but predicting complete future representations may devote modeling capacity to visual content already available in current observations. W…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.46243v1"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
+   "detail": "作者：Dahui Gao、Kewei Shi、Meishan Guo 等｜High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effective…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.46224v1"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "开源",
+   "company": "xiewei7492-lab",
+   "title": "xiewei7492-lab/gaozhi-embodied-intelligence-book：具身智能专业教学体系｜高职专科与职业本科 ·《具身智能概论与实践》80学时专业基础课与交互实验",
+   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-31",
+   "source": "GitHub",
+   "url": "https://github.com/xiewei7492-lab/gaozhi-embodied-intelligence-book"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "开源",
+   "company": "ruiqi-song",
+   "title": "ruiqi-song/PhysicalRSI：Agentic Embodied AI: Towards Recursive Self-Improvement of Physical Intelligence",
+   "detail": "★ 1 ｜ 语言：Python ｜ 最近更新：2026-12-30",
+   "source": "GitHub",
+   "url": "https://github.com/ruiqi-song/PhysicalRSI"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "开源",
+   "company": "weltin12138-create",
+   "title": "weltin12138-create/industry-research-portfolio：Independent cross-industry research: semiconductors, AI chips, advanced packagi…",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-30",
+   "source": "GitHub",
+   "url": "https://github.com/weltin12138-create/industry-research-portfolio"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "开源",
+   "company": "dexmal",
+   "title": "dexmal/opendm：An Open-World Foundation Model for General-Purpose Embodied Intelligence.",
+   "detail": "★ 2657 ｜ 语言：Python ｜ 最近更新：2026-12-30",
+   "source": "GitHub",
+   "url": "https://github.com/dexmal/opendm"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "开源",
+   "company": "JiaHongZ",
+   "title": "JiaHongZ/embodied_intelligence_paper：",
+   "detail": "★ 1 ｜ 语言：Python ｜ 最近更新：2026-12-30",
+   "source": "GitHub",
+   "url": "https://github.com/JiaHongZ/embodied_intelligence_paper"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "开源",
+   "company": "YuHai001",
+   "title": "YuHai001/ai-paper-digest：Daily multi-source digest for AI, machine learning, large model, and embodied i…",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-30",
+   "source": "GitHub",
+   "url": "https://github.com/YuHai001/ai-paper-digest"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "开源",
+   "company": "maxim-paradise",
+   "title": "maxim-paradise/nerves-of-steel：A humanoid robot balances on a tower of rolling oil drums above the clouds. Onl…",
+   "detail": "★ 0 ｜ 语言：JavaScript ｜ 最近更新：2026-12-30",
+   "source": "GitHub",
+   "url": "https://github.com/maxim-paradise/nerves-of-steel"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "开源",
+   "company": "vivekchand",
+   "title": "vivekchand/clawmetry：Observability and governance for digital agents and physical AI. Monitor Claude…",
+   "detail": "★ 447 ｜ 语言：Python ｜ 最近更新：2026-12-31",
+   "source": "GitHub",
+   "url": "https://github.com/vivekchand/clawmetry"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "开源",
+   "company": "JAICHANGPARK",
+   "title": "JAICHANGPARK/humanoid-map：Global Humanoid Robotics Map — 30-language interactive world map of humanoid ro…",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-30",
+   "source": "GitHub",
+   "url": "https://github.com/JAICHANGPARK/humanoid-map"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "开源",
+   "company": "iskandarputra",
+   "title": "iskandarputra/agents_office：A live 3D virtual office where your Claude Code, Antigravity & Codex AI agents …",
+   "detail": "★ 42 ｜ 语言：JavaScript ｜ 最近更新：2026-12-30",
+   "source": "GitHub",
+   "url": "https://github.com/iskandarputra/agents_office"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "开源",
+   "company": "benjiesiegel1414",
+   "title": "benjiesiegel1414/robotetfs：RobotETFs.com: every robotics, humanoid and automatin ETF, ranked and compared",
+   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-30",
+   "source": "GitHub",
+   "url": "https://github.com/benjiesiegel1414/robotetfs"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "开源",
+   "company": "rmcmurrer81",
+   "title": "rmcmurrer81/Kira：Humanoid female robot",
+   "detail": "★ 0 ｜ 语言：JavaScript ｜ 最近更新：2026-12-30",
+   "source": "GitHub",
+   "url": "https://github.com/rmcmurrer81/Kira"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "媒体",
+   "company": "量子位",
+   "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+   "detail": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520116.html"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "媒体",
+   "company": "量子位",
+   "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+   "detail": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520106.html"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "媒体",
+   "company": "量子位",
+   "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+   "detail": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520099.html"
+  },
+  {
+   "date": "2026-12-29",
+   "category": "媒体",
+   "company": "量子位",
+   "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+   "detail": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520043.html"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限",
+   "detail": "<p data-vmark=\"6295\">IT之家 12 月 30 日消息，据《纽约时报》报道，马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断，<strong>涉及数百名参与数据标注和模型训练的员工</strong>。</p><p data-vmark=\"5294\">Anthropi…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/061.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "欧洲市场复苏抵消中美下滑，特斯拉有望三年来首次实现年度交付量增长",
+   "detail": "<p data-vmark=\"5b2d\">IT之家 12 月 30 日消息，据路透社 12 月 30 日报道，尽管埃隆・马斯克（Elon Musk）在 2026 年淡化了汽车业务、将重心转向自动驾驶汽车和人形机器人，但在欧洲市场复苏的推动下，特斯拉仍有望实现三年来首次年度交付量增长。</p><p style=\"text-align: center;\" data-vmark=\"852a\"><img…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/046.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "微软 AI 掌舵者苏莱曼预测超级智能有望在 2027 年底前出现、明年有超 10 万台人形机器人出货，大多数在中国制造",
+   "detail": "<p data-vmark=\"a21c\">IT之家 12 月 30 日消息，微软 AI 负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）今日发文，阐述了他对于 2027 年人工智能发展的 15 项预测。</p><p data-vmark=\"7789\">他认为未来一年 AI 领域可能迎来重大变化。苏莱曼预计，递归自我改进（RSI）有望推动 AI 智能水平快速跃升，超级智能很有可能在 …",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/027.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "雷神预告 ZERO Air 15 轻薄游戏本赛车版，CES 2027 展出",
+   "detail": "<p data-vmark=\"474c\">IT之家 12 月 30 日消息，雷神 (THUNDEROBOT) 今日宣布将在 CES 2027 展出<strong>全新 ZERO Air 15 轻薄游戏本的赛车版</strong>。其 A 面以白色为基调，红黑两色点缀塑造出醒目的车道图案。</p><p data-vmark=\"cbd8\" style=\"text-align: center;\"><i…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/020.htm"
+  },
+  {
+   "date": "2026-12-23",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+   "detail": "作者：Wanshui Gan、Jinghao Yan、Kaixu Chen 等｜We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs …",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.39846v1"
+  },
+  {
+   "date": "2026-12-22",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "BBM: Brain-Body Models for Real-Time Embodied Intelligence",
+   "detail": "作者：Haoran Lv、Yongchang Yu、Manqin Wang 等｜Autoregressive language models condition on a fixed input per turn and define no distribution over whether to act at a given moment. End-to-end embodied models couple cognition and motor control: act…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.36600v1"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge",
+   "detail": "作者： Huawei Noah EAI Team｜What forms can scaling take in embodied intelligence? Modern discussions of scaling have largely centered on increasing training data, neural network size, and computation. Yet an earlier tradition i…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.35965v1"
+  },
+  {
+   "date": "2026-12-21",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+   "detail": "作者：Yuyang Liu、Xueguang Lyu、Yang Gao｜A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.35352v1"
+  },
+  {
+   "date": "2026-12-28",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+   "detail": "作者：Jiakun Zheng、Zehao Yu、Feng Jian 等｜Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse t…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.44265v1"
   },
   {
    "date": "2026-12-24",
@@ -306,15 +612,6 @@
    "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-29",
    "source": "GitHub",
    "url": "https://github.com/OpenG1Humanoid/humanoid"
-  },
-  {
-   "date": "2026-12-29",
-   "category": "开源",
-   "company": "benjiesiegel1414",
-   "title": "benjiesiegel1414/robotetfs：RobotETFs.com: every robotics, humanoid and automatin ETF, ranked and compared",
-   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-29",
-   "source": "GitHub",
-   "url": "https://github.com/benjiesiegel1414/robotetfs"
   },
   {
    "date": "2026-12-29",
@@ -652,15 +949,6 @@
   {
    "date": "2026-12-27",
    "category": "开源",
-   "company": "dexmal",
-   "title": "dexmal/opendm：An Open-World Foundation Model for General-Purpose Embodied Intelligence.",
-   "detail": "★ 2582 ｜ 语言：Python ｜ 最近更新：2026-12-27",
-   "source": "GitHub",
-   "url": "https://github.com/dexmal/opendm"
-  },
-  {
-   "date": "2026-12-27",
-   "category": "开源",
    "company": "OMEGA-i",
    "title": "OMEGA-i/OmegaPlayground：Ω-Playground · Closed-loop simulation and synchronized data collection for embo…",
    "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-27",
@@ -769,15 +1057,6 @@
   {
    "date": "2026-12-26",
    "category": "开源",
-   "company": "rmcmurrer81",
-   "title": "rmcmurrer81/Kira：Humanoid female robot",
-   "detail": "★ 0 ｜ 语言：JavaScript ｜ 最近更新：2026-12-26",
-   "source": "GitHub",
-   "url": "https://github.com/rmcmurrer81/Kira"
-  },
-  {
-   "date": "2026-12-26",
-   "category": "开源",
    "company": "ShuaixinHuang",
    "title": "ShuaixinHuang/awesome-robotics：🤖 A curated collection of robotics and embodied AI resources, covering VLA mode…",
    "detail": "★ 16 ｜ 语言：Python ｜ 最近更新：2026-12-26",
@@ -846,24 +1125,6 @@
    "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2026-12-25",
    "source": "GitHub",
    "url": "https://github.com/sizhet/Embodied-Rational-Reference-Intelligence"
-  },
-  {
-   "date": "2026-12-25",
-   "category": "开源",
-   "company": "weltin12138-create",
-   "title": "weltin12138-create/industry-research-portfolio：Independent cross-industry research: semiconductors, AI chips, advanced packagi…",
-   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-25",
-   "source": "GitHub",
-   "url": "https://github.com/weltin12138-create/industry-research-portfolio"
-  },
-  {
-   "date": "2026-12-25",
-   "category": "开源",
-   "company": "JiaHongZ",
-   "title": "JiaHongZ/embodied_intelligence_paper：",
-   "detail": "★ 1 ｜ 语言：Python ｜ 最近更新：2026-12-25",
-   "source": "GitHub",
-   "url": "https://github.com/JiaHongZ/embodied_intelligence_paper"
   },
   {
    "date": "2026-12-26",
