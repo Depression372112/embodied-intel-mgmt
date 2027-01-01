@@ -1,6 +1,15 @@
 {
- "updated_at": "2026-12-31T00:40:21Z",
+ "updated_at": "2027-01-01T00:44:28Z",
  "items": [
+  {
+   "date": "2026-12-29",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Zero-shot Puncture Detection for Soft Robots with a Single IMU",
+   "detail": "作者：Tejonidhi R. Deshpande、Rishabh Goel、Yunzhi Li 等｜Soft robots promise safe and compliant interaction. With applications ranging from surgical robotics to search and rescue, these machines often encounter rough interaction with their environment. Sof…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.47452v1"
+  },
   {
    "date": "2026-12-29",
    "category": "论文",
@@ -65,13 +74,13 @@
    "url": "http://arxiv.org/abs/2612.40834v1"
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-30",
    "category": "论文",
    "company": "arXiv",
-   "title": "CounterPhys: Benchmarking Physical Intuition in Multi-Mechanism Counterfactual Video Reasoning",
-   "detail": "作者：Lijing Luo、Ruizhe Zhou、Kun Xiang 等｜Evaluating intuitive physics in multimodal foundation models is essential for assessing their readiness for embodied intelligence and world modeling. However, existing benchmarks often rely on simpli…",
+   "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+   "detail": "作者：Liwei Zhu、Sen Wang、Leyan Zhou 等｜Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and…",
    "source": "arXiv",
-   "url": "http://arxiv.org/abs/2612.43170v1"
+   "url": "http://arxiv.org/abs/2612.49133v1"
   },
   {
    "date": "2026-12-29",
@@ -135,6 +144,231 @@
    "detail": "作者：Yuebo Tan、Chuang Cheng、Yanze Yuan 等｜Brachiation complements legged locomotion by letting humanoid robots cross obstructed ground using overhead supports. With limited arm strength and short contact-switching windows, however, coordinat…",
    "source": "arXiv",
    "url": "http://arxiv.org/abs/2612.41686v1"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference",
+   "detail": "作者：Weikai Xu、Bohan Li、Yuan Xie｜Dual-system vision-language-action (VLA) policies pair a slow vision-language model (VLM) as System 2 (S2) with a fast action generator as System 1 (S1). However, running both in parallel on one GPU …",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.48608v1"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models",
+   "detail": "作者：Xiyue Xu、Xuanhan Wang、Taotao Lu 等｜Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, drive…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.48454v1"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Interject: Measuring the Value of Interrupting a Robot Policy",
+   "detail": "作者：Ziying Song、Zejian Kang、Lei Yang 等｜A language model can correct a vision-language-action (VLA) policy at run time, but an episode that succeeds after a correction does not show that the correction helped. The policy may have recovered…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.48327v1"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment",
+   "detail": "作者：Chang Wu、Yuqi Zhu、Gang He 等｜Under limited bandwidth, remotely deployed Vision-Language-Action (VLA) models often require visual compression to meet runtime frequency demands, which inevitably degrades perception and manipulatio…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.48262v1"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
+   "detail": "作者：Amirmohammad Farzaneh、Osvaldo Simeone｜Vision-language-action (VLA) policies map camera images and natural-language instructions to robot actions, enabling a single model to perform a wide range of manipulation tasks. Runtime failure moni…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.48217v1"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Characterizing and Predicting Stage Contention in Heterogeneous Vision-Language-Action Serving",
+   "detail": "作者：Jiyoung Jeong、Yelim Han、Sanghyeon Lee 等｜Robot factories offload heterogeneous vision-language-action (VLA) inference to shared multi-GPU servers under strict latency service-level objectives (SLOs). Executing one stage at a time underutili…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.47940v1"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks",
+   "detail": "作者：Dooyeol Koh、Yeong Sang Park、Jieyeon Woo 等｜Deploying general-purpose service robots in everyday environments requires solving diverse, long-horizon tasks reliably with practical amounts of demonstration data. Monolithic end-to-end policies st…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.47917v1"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces",
+   "detail": "作者：Weidong Wang、Yifan Han、Ruojiang Bai 等｜Merging multi-task vision-language-action (VLA) policies adapted from a common base lets a robot acquire new skills without jointly retraining its backbone on earlier demonstrations. Under a fixed ra…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.47872v1"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "开源",
+   "company": "avaperez34",
+   "title": "avaperez34/embodied-ae：Embodied.ae — Independent UAE Embodied AI & Humanoid Robotics Intelligence Hub …",
+   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-31",
+   "source": "GitHub",
+   "url": "https://github.com/avaperez34/embodied-ae"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "开源",
+   "company": "JunjieTang-D1",
+   "title": "JunjieTang-D1/JunjieTang-D1.github.io：An independent, single-author research log dedicated to AI infrastructure, cust…",
+   "detail": "★ 1 ｜ 语言：HTML ｜ 最近更新：2026-12-31",
+   "source": "GitHub",
+   "url": "https://github.com/JunjieTang-D1/JunjieTang-D1.github.io"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "开源",
+   "company": "nbajpai-code",
+   "title": "nbajpai-code/pai：Physical AI research, embodied intelligence, and robotics foundation model refe…",
+   "detail": "★ 1 ｜ 语言：Python ｜ 最近更新：2026-12-31",
+   "source": "GitHub",
+   "url": "https://github.com/nbajpai-code/pai"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "开源",
+   "company": "RLinf",
+   "title": "RLinf/RLark：Cross-Cluster Embodied Intelligence Cloud-Native Platform. Manage cross-cluster…",
+   "detail": "★ 255 ｜ 语言：Go ｜ 最近更新：2026-12-31",
+   "source": "GitHub",
+   "url": "https://github.com/RLinf/RLark"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "开源",
+   "company": "spyzss",
+   "title": "spyzss/kinema：KINEMA: Scaling Embodied Intelligence Beyond Real-World Data · COCO Matrix",
+   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-31",
+   "source": "GitHub",
+   "url": "https://github.com/spyzss/kinema"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "开源",
+   "company": "flagos-ai",
+   "title": "flagos-ai/FlagOS-Robo：FlagOS-Robot provide end-to-end toolkit for embodied data loading, model traini…",
+   "detail": "★ 12 ｜ 语言：— ｜ 最近更新：2026-12-31",
+   "source": "GitHub",
+   "url": "https://github.com/flagos-ai/FlagOS-Robo"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "开源",
+   "company": "mcpmessenger",
+   "title": "mcpmessenger/shackleton-2030：Shackleton 2030 - a Godot VR game for the PICO Space Program: you are a humanoi…",
+   "detail": "★ 0 ｜ 语言：GDScript ｜ 最近更新：2027-01-01",
+   "source": "GitHub",
+   "url": "https://github.com/mcpmessenger/shackleton-2030"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "开源",
+   "company": "JerryPlain",
+   "title": "JerryPlain/AiNexGym：Trains a 40 cm humanoid robot to walk, turn and stand on command with reinforce…",
+   "detail": "★ 2 ｜ 语言：Python ｜ 最近更新：2027-01-01",
+   "source": "GitHub",
+   "url": "https://github.com/JerryPlain/AiNexGym"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "开源",
+   "company": "JerryPlain",
+   "title": "JerryPlain/TalosWBC：Whole-body controller for the humanoid robot TALOS in simulation. It walks, squ…",
+   "detail": "★ 1 ｜ 语言：Python ｜ 最近更新：2027-01-01",
+   "source": "GitHub",
+   "url": "https://github.com/JerryPlain/TalosWBC"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "开源",
+   "company": "JAICHANGPARK",
+   "title": "JAICHANGPARK/humanoid-map：Global Humanoid Robotics Map — 30-language interactive world map of humanoid ro…",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-31",
+   "source": "GitHub",
+   "url": "https://github.com/JAICHANGPARK/humanoid-map"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "开源",
+   "company": "dillonfaulk",
+   "title": "dillonfaulk/H1V3-RobotPolicies：Reinforcement learning policies trained in NVIDIA Isaac Lab & MuJoCo Warp for r…",
+   "detail": "★ 6 ｜ 语言：Python ｜ 最近更新：2026-12-31",
+   "source": "GitHub",
+   "url": "https://github.com/dillonfaulk/H1V3-RobotPolicies"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "开源",
+   "company": "iskandarputra",
+   "title": "iskandarputra/agents_office：A live 3D virtual office where your Claude Code, Antigravity & Codex AI agents …",
+   "detail": "★ 45 ｜ 语言：JavaScript ｜ 最近更新：2026-12-31",
+   "source": "GitHub",
+   "url": "https://github.com/iskandarputra/agents_office"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "媒体",
+   "company": "量子位",
+   "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+   "detail": "",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520277.html"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "媒体",
+   "company": "量子位",
+   "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+   "detail": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520116.html"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "媒体",
+   "company": "量子位",
+   "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+   "detail": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520106.html"
+  },
+  {
+   "date": "2026-12-30",
+   "category": "媒体",
+   "company": "量子位",
+   "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+   "detail": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520099.html"
+  },
+  {
+   "date": "2026-12-24",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "CounterPhys: Benchmarking Physical Intuition in Multi-Mechanism Counterfactual Video Reasoning",
+   "detail": "作者：Lijing Luo、Ruizhe Zhou、Kun Xiang 等｜Evaluating intuitive physics in multimodal foundation models is essential for assessing their readiness for embodied intelligence and world modeling. However, existing benchmarks often rely on simpli…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.43170v1"
   },
   {
    "date": "2026-12-24",
@@ -292,24 +526,6 @@
   {
    "date": "2026-12-30",
    "category": "开源",
-   "company": "JAICHANGPARK",
-   "title": "JAICHANGPARK/humanoid-map：Global Humanoid Robotics Map — 30-language interactive world map of humanoid ro…",
-   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-30",
-   "source": "GitHub",
-   "url": "https://github.com/JAICHANGPARK/humanoid-map"
-  },
-  {
-   "date": "2026-12-30",
-   "category": "开源",
-   "company": "iskandarputra",
-   "title": "iskandarputra/agents_office：A live 3D virtual office where your Claude Code, Antigravity & Codex AI agents …",
-   "detail": "★ 42 ｜ 语言：JavaScript ｜ 最近更新：2026-12-30",
-   "source": "GitHub",
-   "url": "https://github.com/iskandarputra/agents_office"
-  },
-  {
-   "date": "2026-12-30",
-   "category": "开源",
    "company": "benjiesiegel1414",
    "title": "benjiesiegel1414/robotetfs：RobotETFs.com: every robotics, humanoid and automatin ETF, ranked and compared",
    "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-30",
@@ -324,33 +540,6 @@
    "detail": "★ 0 ｜ 语言：JavaScript ｜ 最近更新：2026-12-30",
    "source": "GitHub",
    "url": "https://github.com/rmcmurrer81/Kira"
-  },
-  {
-   "date": "2026-12-30",
-   "category": "媒体",
-   "company": "量子位",
-   "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-   "detail": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/520116.html"
-  },
-  {
-   "date": "2026-12-30",
-   "category": "媒体",
-   "company": "量子位",
-   "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-   "detail": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/520106.html"
-  },
-  {
-   "date": "2026-12-30",
-   "category": "媒体",
-   "company": "量子位",
-   "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-   "detail": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/520099.html"
   },
   {
    "date": "2026-12-29",
@@ -877,15 +1066,6 @@
   {
    "date": "2026-12-28",
    "category": "开源",
-   "company": "mcpmessenger",
-   "title": "mcpmessenger/shackleton-2030：Shackleton 2030 - a Godot VR game for the PICO Space Program: you are a humanoi…",
-   "detail": "★ 0 ｜ 语言：GDScript ｜ 最近更新：2026-12-28",
-   "source": "GitHub",
-   "url": "https://github.com/mcpmessenger/shackleton-2030"
-  },
-  {
-   "date": "2026-12-28",
-   "category": "开源",
    "company": "MaxwellProfit",
    "title": "MaxwellProfit/humanoid-robots-monitor：Daily humanoid robotics monitoring digest (feeds → dedupe → dashboard)",
    "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-28",
@@ -922,15 +1102,6 @@
   {
    "date": "2026-12-27",
    "category": "开源",
-   "company": "avaperez34",
-   "title": "avaperez34/embodied-ae：Embodied.ae — Independent UAE Embodied AI & Humanoid Robotics Intelligence Hub …",
-   "detail": "★ 0 ｜ 语言：HTML ｜ 最近更新：2026-12-27",
-   "source": "GitHub",
-   "url": "https://github.com/avaperez34/embodied-ae"
-  },
-  {
-   "date": "2026-12-27",
-   "category": "开源",
    "company": "Futuur33",
    "title": "Futuur33/Genesis-research：An independent open source research initiative exploring artificial consciousne…",
    "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2026-12-27",
@@ -954,15 +1125,6 @@
    "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-27",
    "source": "GitHub",
    "url": "https://github.com/OMEGA-i/OmegaPlayground"
-  },
-  {
-   "date": "2026-12-27",
-   "category": "开源",
-   "company": "JerryPlain",
-   "title": "JerryPlain/TalosWBC：Whole-body humanoid control from push recovery to one-leg squats: one controlle…",
-   "detail": "★ 1 ｜ 语言：Python ｜ 最近更新：2026-12-27",
-   "source": "GitHub",
-   "url": "https://github.com/JerryPlain/TalosWBC"
   },
   {
    "date": "2026-12-27",
@@ -1107,15 +1269,6 @@
    "detail": "<p data-vmark=\"1dd6\">IT之家 12 月 26 日消息，据韩媒每日经济新闻昨日报道，在明年 1 月于拉斯维加斯举办的全球最大 IT 及消费电子展 CES 2027 上，三星电子将展示其自主研发的人形机器人，并带来一场 K-POP 舞蹈表演。</p><p data-vmark=\"c549\">据业内人士透露，三星正筹备在 CES 2027 上进行一场演示：多台人形机器人将伴随韩国…",
    "source": "IT之家",
    "url": "https://www.ithome.com/1/047/960.htm"
-  },
-  {
-   "date": "2026-12-25",
-   "category": "开源",
-   "company": "nbajpai-code",
-   "title": "nbajpai-code/pai：Physical AI research, embodied intelligence, and robotics foundation model refe…",
-   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-25",
-   "source": "GitHub",
-   "url": "https://github.com/nbajpai-code/pai"
   },
   {
    "date": "2026-12-25",
