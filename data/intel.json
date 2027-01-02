@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T00:44:28Z",
+ "updated_at": "2027-01-02T00:41:04Z",
  "items": [
   {
    "date": "2026-12-29",
@@ -74,6 +74,42 @@
    "url": "http://arxiv.org/abs/2612.40834v1"
   },
   {
+   "date": "2026-12-31",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation",
+   "detail": "作者：Ruturaj S. Sambhus、Dohyeon Kim、Kaveh Akbari Hamed｜This paper presents CarryMPC, a nonlinear model predictive control (NMPC) framework based on control barrier functions (CBFs) for cooperative loco-manipulation by two humanoid robots carrying a share…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.51062v1"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "SafeRuna: A Benchmark for Safe Robot Motion Execution under Dynamic Human Intrusions",
+   "detail": "作者：Sen Peng、Xin Ma、Hu Li 等｜Executing prescribed whole-body motions in environments shared with people requires humanoid robots to ensure human safety while preserving the intended motion as much as possible. Adjustments to avo…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.50642v1"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots",
+   "detail": "作者：Yuzhe Gu、Reva Agarwal、Andrew Tao 等｜Recent agentic systems operate a humanoid robot through a vision-language model and a whole-body controller, and they are emerging as a promising path toward generalist humanoid robots that handle op…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.50307v1"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions",
+   "detail": "作者：Haecheol Park、Hyunho Noh、Jaehong Kim 等｜Humanoid robots need to adapt and connect whole-body movements to traverse a sequence of obstacles in environments designed for humans. To learn these movements, existing methods use reinforcement le…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.49972v1"
+  },
+  {
    "date": "2026-12-30",
    "category": "论文",
    "company": "arXiv",
@@ -108,6 +144,231 @@
    "detail": "作者：Jiakun Zheng、Zehao Yu、Feng Jian 等｜Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse t…",
    "source": "arXiv",
    "url": "http://arxiv.org/abs/2612.44265v2"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+   "detail": "作者：Zengyi Wo、Yukang Cao、Shiyu Zhang 等｜A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two …",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.51119v1"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+   "detail": "作者：Lunjun Zhang、Jimmy Ba｜Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store t…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.51061v1"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "CFG-DAgger: Learning from Corrections, Steering Away from Mistakes",
+   "detail": "作者：Xi Zhang、Caicheng Wang、Ziyuan Qin 等｜Vision-language-action (VLA) flow policies fine-tuned by imitation drift into uncovered states. Interactive methods like HG-DAgger imitate expert corrections while discarding failed autonomous rollou…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.51021v1"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+   "detail": "作者：Yoshihiro Sato、Sunhwi Kang、Katsushi Ikeuchi｜End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS f…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.50728v1"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies",
+   "detail": "作者：Xuji Zhang｜We study bounded visual memory for history-dependent Vision-Language-Action (VLA) manipulation in simulation on RoboMME. On RoboMME, the released uniform frame-sampling baseline (FrameSamp+Modul) ret…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.50662v1"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes",
+   "detail": "作者：Marcin Spoczynski、Selvakumar Panneer、Alexander Heinecke｜Vision-language-action (VLA) policies such as π0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference. We ask whether one Intel Arc Pro B70 GPU can serve π0.5 at publish…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.50598v1"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+   "detail": "作者：Yongdong Wang、Yuya Shimizu、Yusheng Wang 等｜Vision-Language-Action (VLA) models for wheeled, legged and aerial robots generally assume a base that carries the camera and follows a velocity command. Snake robots, which can enter narrow spaces i…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.50583v1"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "论文",
+   "company": "arXiv",
+   "title": "FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift",
+   "detail": "作者：Jingliang Gu｜Online policy distillation transfers manipulation skills from large vision-language-action (VLA) teachers into compact students during interaction, yet flow-matching VLAs suffer from nested drift acr…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.50536v1"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "开源",
+   "company": "genglyu",
+   "title": "genglyu/weftlark-rust：Weftlark · 织翎 — Embodied intelligence research on how robots learn, practice an…",
+   "detail": "★ 1 ｜ 语言：Rust ｜ 最近更新：2027-01-02",
+   "source": "GitHub",
+   "url": "https://github.com/genglyu/weftlark-rust"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "开源",
+   "company": "b2agi",
+   "title": "b2agi/physical-ai-ranking-2027：B2AGI | EPAI — Embodied Physical Agentic Intelligence. Industry Atlas, country …",
+   "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2027-01-01",
+   "source": "GitHub",
+   "url": "https://github.com/b2agi/physical-ai-ranking-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "开源",
+   "company": "b2agi",
+   "title": "b2agi/physical-ai-white-paper-2027：B2AGI | EPAI — Embodied Physical Agentic Intelligence. Illustrated Physical AI …",
+   "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2027-01-01",
+   "source": "GitHub",
+   "url": "https://github.com/b2agi/physical-ai-white-paper-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "开源",
+   "company": "aliturgutbozkurt",
+   "title": "aliturgutbozkurt/embodied-intelligence-2027-for-dummies-turkce：Embodied Intelligence 2027 for Dummies (Türkçe Edisyon): Physical AI, VLA Model…",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2027-01-01",
+   "source": "GitHub",
+   "url": "https://github.com/aliturgutbozkurt/embodied-intelligence-2027-for-dummies-turkce"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "开源",
+   "company": "Brainstaind-Dev",
+   "title": "Brainstaind-Dev/GrokBuild：embodied Intelligence Research",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2027-01-01",
+   "source": "GitHub",
+   "url": "https://github.com/Brainstaind-Dev/GrokBuild"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "开源",
+   "company": "chenwudao",
+   "title": "chenwudao/chenwudao：陈俊西 · 可信与高效的具身智能研究与项目 | Junxi Chen · Trustworthy and Efficient Embodied Intelli…",
+   "detail": "★ 0 ｜ 语言：— ｜ 最近更新：2027-01-01",
+   "source": "GitHub",
+   "url": "https://github.com/chenwudao/chenwudao"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "开源",
+   "company": "maxim-paradise",
+   "title": "maxim-paradise/nerves-of-steel：A humanoid robot balances on a tower of rolling oil drums above the clouds. Onl…",
+   "detail": "★ 0 ｜ 语言：JavaScript ｜ 最近更新：2027-01-02",
+   "source": "GitHub",
+   "url": "https://github.com/maxim-paradise/nerves-of-steel"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "开源",
+   "company": "mcpmessenger",
+   "title": "mcpmessenger/shackleton-2030：Shackleton 2030 - a Godot VR game for the PICO Space Program: you are a humanoi…",
+   "detail": "★ 0 ｜ 语言：GDScript ｜ 最近更新：2027-01-01",
+   "source": "GitHub",
+   "url": "https://github.com/mcpmessenger/shackleton-2030"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "开源",
+   "company": "KUMAVINI",
+   "title": "KUMAVINI/Physical-AI-for-Anyone：physical-ai robotics humanoid-robot simulator mujoco unitree-g1 imitation-learn…",
+   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2027-01-01",
+   "source": "GitHub",
+   "url": "https://github.com/KUMAVINI/Physical-AI-for-Anyone"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "开源",
+   "company": "robocurve",
+   "title": "robocurve/inspect-robots：Open source evals for physical AI. Run any LLM/VLA on any arm/humanoid against …",
+   "detail": "★ 819 ｜ 语言：Python ｜ 最近更新：2027-01-01",
+   "source": "GitHub",
+   "url": "https://github.com/robocurve/inspect-robots"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "开源",
+   "company": "berkeley-humanoids",
+   "title": "berkeley-humanoids/lite-sdk2：SDK for Berkeley Humanoids robots lowlevel communication.",
+   "detail": "★ 2 ｜ 语言：Python ｜ 最近更新：2027-01-01",
+   "source": "GitHub",
+   "url": "https://github.com/berkeley-humanoids/lite-sdk2"
+  },
+  {
+   "date": "2027-01-01",
+   "category": "开源",
+   "company": "thanhndv212",
+   "title": "thanhndv212/figaroh-plus：A system identification framework for robots",
+   "detail": "★ 88 ｜ 语言：Python ｜ 最近更新：2027-01-01",
+   "source": "GitHub",
+   "url": "https://github.com/thanhndv212/figaroh-plus"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "媒体",
+   "company": "量子位",
+   "title": "这年头具身大模型的就业面，属实有点广了啊…",
+   "detail": "模型能力用于新的行业作业任务",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520408.html"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "媒体",
+   "company": "量子位",
+   "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+   "detail": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520317.html"
+  },
+  {
+   "date": "2026-12-31",
+   "category": "媒体",
+   "company": "量子位",
+   "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+   "detail": "",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520277.html"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案",
+   "detail": "<p data-vmark=\"289a\">IT之家 1 月 1 日消息，科沃斯扫地机器人在经历新年第一天批量“罢工”后，IT之家网友今晚反馈官方已经给出解决方案，产品已陆续恢复使用。</p><p data-vmark=\"6e84\">官方公告显示：“App 离线相关问题处理：将地宝放置于网络信号良好区域，将地宝关机后再次开机，<strong>等待 2 分钟后再进行使用</strong>。”</p>…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/817.htm"
+  },
+  {
+   "date": "2027-01-02",
+   "category": "媒体",
+   "company": "IT之家",
+   "title": "（更新：已陆续恢复使用）新年第一天扫地机器人批量“罢工”，科沃斯回应称正在处理",
+   "detail": "<p data-vmark=\"bd1c\"><strong>20:27 更新：</strong>IT之家网友反馈，科沃斯扫地机器人已陆续恢复使用。官方公告显示：“App 离线相关问题处理：将地宝放置于网络信号良好区域，将地宝关机后再次开机，等待 2 分钟后再进行使用。”</p><p data-vmark=\"3c1b\" style=\"text-align: center;\"><img src=\"ht…",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/811.htm"
   },
   {
    "date": "2026-12-28",
@@ -274,15 +535,6 @@
   {
    "date": "2027-01-01",
    "category": "开源",
-   "company": "mcpmessenger",
-   "title": "mcpmessenger/shackleton-2030：Shackleton 2030 - a Godot VR game for the PICO Space Program: you are a humanoi…",
-   "detail": "★ 0 ｜ 语言：GDScript ｜ 最近更新：2027-01-01",
-   "source": "GitHub",
-   "url": "https://github.com/mcpmessenger/shackleton-2030"
-  },
-  {
-   "date": "2027-01-01",
-   "category": "开源",
    "company": "JerryPlain",
    "title": "JerryPlain/AiNexGym：Trains a 40 cm humanoid robot to walk, turn and stand on command with reinforce…",
    "detail": "★ 2 ｜ 语言：Python ｜ 最近更新：2027-01-01",
@@ -324,15 +576,6 @@
    "detail": "★ 45 ｜ 语言：JavaScript ｜ 最近更新：2026-12-31",
    "source": "GitHub",
    "url": "https://github.com/iskandarputra/agents_office"
-  },
-  {
-   "date": "2026-12-31",
-   "category": "媒体",
-   "company": "量子位",
-   "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-   "detail": "",
-   "source": "量子位",
-   "url": "https://www.qbitai.com/2026/12/520277.html"
   },
   {
    "date": "2026-12-30",
@@ -504,15 +747,6 @@
    "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-30",
    "source": "GitHub",
    "url": "https://github.com/YuHai001/ai-paper-digest"
-  },
-  {
-   "date": "2026-12-30",
-   "category": "开源",
-   "company": "maxim-paradise",
-   "title": "maxim-paradise/nerves-of-steel：A humanoid robot balances on a tower of rolling oil drums above the clouds. Onl…",
-   "detail": "★ 0 ｜ 语言：JavaScript ｜ 最近更新：2026-12-30",
-   "source": "GitHub",
-   "url": "https://github.com/maxim-paradise/nerves-of-steel"
   },
   {
    "date": "2026-12-31",
@@ -720,15 +954,6 @@
    "detail": "★ 0 ｜ 语言：TypeScript ｜ 最近更新：2026-12-29",
    "source": "GitHub",
    "url": "https://github.com/NickOrtiz/swarm"
-  },
-  {
-   "date": "2026-12-29",
-   "category": "开源",
-   "company": "Brainstaind-Dev",
-   "title": "Brainstaind-Dev/GrokBuild：embodied Intelligence Research",
-   "detail": "★ 0 ｜ 语言：Python ｜ 最近更新：2026-12-29",
-   "source": "GitHub",
-   "url": "https://github.com/Brainstaind-Dev/GrokBuild"
   },
   {
    "date": "2026-12-29",
